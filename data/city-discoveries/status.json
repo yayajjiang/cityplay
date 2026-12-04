@@ -1,9 +1,9 @@
 {
   "guangzhou": {
     "status": "ok",
-    "checkedAt": "2026-12-03T17:47:11.347Z",
-    "lastSuccessfulAt": "2026-12-03T17:47:11.347Z",
-    "count": 57,
+    "checkedAt": "2026-12-04T13:51:17.247Z",
+    "lastSuccessfulAt": "2026-12-04T13:51:17.247Z",
+    "count": 55,
     "sources": [
       {
         "url": "https://www.douban.com/location/guangzhou/events/week-all",
@@ -39,8 +39,8 @@
   },
   "shanghai": {
     "status": "ok",
-    "checkedAt": "2026-12-03T17:47:07.902Z",
-    "lastSuccessfulAt": "2026-12-03T17:47:07.902Z",
+    "checkedAt": "2026-12-04T13:51:12.679Z",
+    "lastSuccessfulAt": "2026-12-04T13:51:12.679Z",
     "count": 59,
     "sources": [
       {
@@ -77,9 +77,9 @@
   },
   "hangzhou": {
     "status": "ok",
-    "checkedAt": "2026-12-03T17:47:15.804Z",
-    "lastSuccessfulAt": "2026-12-03T17:47:15.804Z",
-    "count": 55,
+    "checkedAt": "2026-12-04T13:51:23.198Z",
+    "lastSuccessfulAt": "2026-12-04T13:51:23.198Z",
+    "count": 56,
     "sources": [
       {
         "url": "https://www.douban.com/location/hangzhou/events/week-all",
@@ -94,7 +94,7 @@
       {
         "url": "https://www.douban.com/location/hangzhou/events/week-film",
         "status": "ok",
-        "count": 1
+        "count": 0
       },
       {
         "url": "https://www.douban.com/location/hangzhou/events/week-music",
@@ -115,19 +115,19 @@
   },
   "shenzhen": {
     "status": "ok",
-    "checkedAt": "2026-12-03T17:47:11.923Z",
-    "lastSuccessfulAt": "2026-12-03T17:47:11.923Z",
+    "checkedAt": "2026-12-04T13:51:17.080Z",
+    "lastSuccessfulAt": "2026-12-04T13:51:17.080Z",
     "count": 60,
     "sources": [
       {
         "url": "https://www.douban.com/location/shenzhen/events/week-all",
         "status": "ok",
-        "count": 7
+        "count": 8
       },
       {
         "url": "https://www.douban.com/location/shenzhen/events/week-exhibition",
         "status": "ok",
-        "count": 7
+        "count": 10
       },
       {
         "url": "https://www.douban.com/location/shenzhen/events/week-film",
@@ -153,8 +153,8 @@
   },
   "beijing": {
     "status": "ok",
-    "checkedAt": "2026-12-03T17:47:07.663Z",
-    "lastSuccessfulAt": "2026-12-03T17:47:07.663Z",
+    "checkedAt": "2026-12-04T13:51:12.681Z",
+    "lastSuccessfulAt": "2026-12-04T13:51:12.681Z",
     "count": 60,
     "sources": [
       {
