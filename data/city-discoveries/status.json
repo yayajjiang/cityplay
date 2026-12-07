@@ -1,9 +1,9 @@
 {
   "guangzhou": {
     "status": "ok",
-    "checkedAt": "2026-12-06T22:37:20.237Z",
-    "lastSuccessfulAt": "2026-12-06T22:37:20.237Z",
-    "count": 56,
+    "checkedAt": "2026-12-07T14:38:26.683Z",
+    "lastSuccessfulAt": "2026-12-07T14:38:26.683Z",
+    "count": 57,
     "sources": [
       {
         "url": "https://www.douban.com/location/guangzhou/events/week-all",
@@ -28,7 +28,7 @@
       {
         "url": "https://www.douban.com/location/guangzhou/events/week-sports",
         "status": "ok",
-        "count": 2
+        "count": 3
       },
       {
         "url": "https://www.douban.com/location/guangzhou/events/week-party",
@@ -38,15 +38,15 @@
     ]
   },
   "shanghai": {
-    "status": "partial",
-    "checkedAt": "2026-12-06T22:37:07.995Z",
-    "lastSuccessfulAt": "2026-12-06T22:37:07.995Z",
-    "count": 55,
+    "status": "ok",
+    "checkedAt": "2026-12-07T14:38:22.412Z",
+    "lastSuccessfulAt": "2026-12-07T14:38:22.412Z",
+    "count": 56,
     "sources": [
       {
         "url": "https://www.douban.com/location/shanghai/events/week-all",
-        "status": "failed",
-        "error": "fetch failed"
+        "status": "ok",
+        "count": 10
       },
       {
         "url": "https://www.douban.com/location/shanghai/events/week-exhibition",
@@ -77,9 +77,9 @@
   },
   "hangzhou": {
     "status": "ok",
-    "checkedAt": "2026-12-06T22:37:24.108Z",
-    "lastSuccessfulAt": "2026-12-06T22:37:24.108Z",
-    "count": 54,
+    "checkedAt": "2026-12-07T14:38:34.585Z",
+    "lastSuccessfulAt": "2026-12-07T14:38:34.585Z",
+    "count": 56,
     "sources": [
       {
         "url": "https://www.douban.com/location/hangzhou/events/week-all",
@@ -115,8 +115,8 @@
   },
   "shenzhen": {
     "status": "ok",
-    "checkedAt": "2026-12-06T22:37:21.081Z",
-    "lastSuccessfulAt": "2026-12-06T22:37:21.081Z",
+    "checkedAt": "2026-12-07T14:38:29.098Z",
+    "lastSuccessfulAt": "2026-12-07T14:38:29.098Z",
     "count": 60,
     "sources": [
       {
@@ -152,20 +152,20 @@
     ]
   },
   "beijing": {
-    "status": "partial",
-    "checkedAt": "2026-12-06T22:37:17.254Z",
-    "lastSuccessfulAt": "2026-12-06T22:37:17.254Z",
+    "status": "ok",
+    "checkedAt": "2026-12-07T14:38:21.885Z",
+    "lastSuccessfulAt": "2026-12-07T14:38:21.885Z",
     "count": 59,
     "sources": [
       {
         "url": "https://www.douban.com/location/beijing/events/week-all",
-        "status": "failed",
-        "error": "fetch failed"
+        "status": "ok",
+        "count": 9
       },
       {
         "url": "https://www.douban.com/location/beijing/events/week-exhibition",
-        "status": "failed",
-        "error": "fetch failed"
+        "status": "ok",
+        "count": 10
       },
       {
         "url": "https://www.douban.com/location/beijing/events/week-film",

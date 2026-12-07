@@ -1,5 +1,20 @@
 [
   {
+    "id": "369c10f01a42f5420618",
+    "city": "shenzhen",
+    "title": "深圳周末徒步|约周边短途旅行 休闲周末 山河湖海",
+    "category": "户外",
+    "url": "https://www.douban.com/event/38038248/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/shenzhen/events/week-all",
+    "discoveredAt": "2026-12-07",
+    "lastSeenAt": "2026-12-07",
+    "start": "2026-12-12T10:00:00",
+    "end": "2027-02-27T19:00:00",
+    "location": "深圳 南山区 塘朗山",
+    "price": "免费"
+  },
+  {
     "id": "df594be2321959129725",
     "city": "shenzhen",
     "title": "[跨年狂欢]南山丨深圳必打卡丨青深音乐会丨流行/民谣/摇滚/R&B丨氛围感拉满丨E人合唱丨i人友好丨",
@@ -75,21 +90,6 @@
     "price": "29.00元起"
   },
   {
-    "id": "c70bd96feb414f882d32",
-    "city": "shenzhen",
-    "title": "嗨翻·山野读书会 | 带一本书去徒步，与自然同频呼吸！",
-    "category": "户外",
-    "url": "https://www.douban.com/event/38127448/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/shenzhen/events/week-party",
-    "discoveredAt": "2026-10-23",
-    "lastSeenAt": "2026-11-03",
-    "start": "2026-10-24T14:00:00",
-    "end": "2027-01-17T17:00:00",
-    "location": "深圳 盐田区 大梅沙沙滩",
-    "price": "88元(单人单期)"
-  },
-  {
     "id": "4daf1b1bcea748e0dfa7",
     "city": "shenzhen",
     "title": "职业分享趴 多维人生 交流会",
@@ -103,6 +103,21 @@
     "end": "2027-02-27T16:00:00",
     "location": "深圳 南山区 深大地铁站",
     "price": "免费"
+  },
+  {
+    "id": "c70bd96feb414f882d32",
+    "city": "shenzhen",
+    "title": "嗨翻·山野读书会 | 带一本书去徒步，与自然同频呼吸！",
+    "category": "户外",
+    "url": "https://www.douban.com/event/38127448/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/shenzhen/events/week-party",
+    "discoveredAt": "2026-10-23",
+    "lastSeenAt": "2026-11-03",
+    "start": "2026-10-24T14:00:00",
+    "end": "2027-01-17T17:00:00",
+    "location": "深圳 盐田区 大梅沙沙滩",
+    "price": "88元(单人单期)"
   },
   {
     "id": "dfab143484bc5b63df11",
@@ -488,7 +503,7 @@
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/shenzhen/events/week-music",
     "discoveredAt": "2026-12-06",
-    "lastSeenAt": "2026-12-06",
+    "lastSeenAt": "2026-12-07",
     "start": "2026-12-12T17:00:00",
     "end": "2027-03-20T18:00:00",
     "location": "深圳 罗湖区 华禧文化艺术中心 黄贝岭街怡景路2008号德必深广电数创公园B区一楼华禧艺术文化中心",
@@ -810,17 +825,17 @@
     "price": "580.0元起"
   },
   {
-    "id": "d26b680e3b6b0029967f",
+    "id": "8ee37a1eed4bb1f67d7a",
     "city": "shenzhen",
-    "title": "华禧艺术 云宫之音西游记经典民族音乐会 86版西游原版演奏范睿",
+    "title": "华禧艺术 岁月鎏金 港乐怀旧金曲 民乐音乐会",
     "category": "演出",
-    "url": "https://www.douban.com/event/38083775/",
+    "url": "https://www.douban.com/event/38114314/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/shenzhen/events/week-music",
     "discoveredAt": "2026-11-30",
     "lastSeenAt": "2026-12-07",
-    "start": "2027-01-03T19:30:00",
-    "end": "2027-03-14T20:30:00",
+    "start": "2026-12-07T19:30:00",
+    "end": "2027-03-22T20:30:00",
     "location": "深圳 罗湖区 华禧文化艺术中心 黄贝岭街怡景路2008号德必深广电数创公园B区一楼华禧艺术文化中心",
     "price": "48.0元起"
   },
@@ -855,17 +870,17 @@
     "price": "98.0元起"
   },
   {
-    "id": "8ee37a1eed4bb1f67d7a",
+    "id": "d26b680e3b6b0029967f",
     "city": "shenzhen",
-    "title": "华禧艺术 岁月鎏金 港乐怀旧金曲 民乐音乐会",
+    "title": "华禧艺术 云宫之音西游记经典民族音乐会 86版西游原版演奏范睿",
     "category": "演出",
-    "url": "https://www.douban.com/event/38114314/",
+    "url": "https://www.douban.com/event/38083775/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/shenzhen/events/week-music",
     "discoveredAt": "2026-11-30",
     "lastSeenAt": "2026-12-07",
-    "start": "2026-12-07T19:30:00",
-    "end": "2027-03-22T20:30:00",
+    "start": "2027-01-03T19:30:00",
+    "end": "2027-03-14T20:30:00",
     "location": "深圳 罗湖区 华禧文化艺术中心 黄贝岭街怡景路2008号德必深广电数创公园B区一楼华禧艺术文化中心",
     "price": "48.0元起"
   },
@@ -883,20 +898,5 @@
     "end": "2026-12-31T17:00:00",
     "location": "深圳 南山区 深圳湾文化广场展览区 创业路阿里中心东北侧约270米",
     "price": "14.0元起"
-  },
-  {
-    "id": "12dfdb34149d12fcf306",
-    "city": "shenzhen",
-    "title": "【双人特惠】福田COCOPark脱口秀丨大咖不定时空降丨笑点密集炸裂丨幽默油条×购物公园站",
-    "category": "演出",
-    "url": "https://www.douban.com/event/36606962/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/shenzhen/events/week-all",
-    "discoveredAt": "2026-11-29",
-    "lastSeenAt": "2026-12-07",
-    "start": "2026-12-07T19:30:00",
-    "end": "2026-12-30T22:30:00",
-    "location": "深圳 南山区 幽默油条喜剧 福华三路268号星河COCOPark三层星河寰宇影城VIP厅",
-    "price": "99.00元"
   }
 ]
