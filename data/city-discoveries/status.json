@@ -1,9 +1,9 @@
 {
   "guangzhou": {
     "status": "ok",
-    "checkedAt": "2026-12-07T14:38:26.683Z",
-    "lastSuccessfulAt": "2026-12-07T14:38:26.683Z",
-    "count": 57,
+    "checkedAt": "2026-12-08T04:47:00.527Z",
+    "lastSuccessfulAt": "2026-12-08T04:47:00.527Z",
+    "count": 58,
     "sources": [
       {
         "url": "https://www.douban.com/location/guangzhou/events/week-all",
@@ -39,9 +39,9 @@
   },
   "shanghai": {
     "status": "ok",
-    "checkedAt": "2026-12-07T14:38:22.412Z",
-    "lastSuccessfulAt": "2026-12-07T14:38:22.412Z",
-    "count": 56,
+    "checkedAt": "2026-12-08T04:46:55.934Z",
+    "lastSuccessfulAt": "2026-12-08T04:46:55.934Z",
+    "count": 59,
     "sources": [
       {
         "url": "https://www.douban.com/location/shanghai/events/week-all",
@@ -56,7 +56,7 @@
       {
         "url": "https://www.douban.com/location/shanghai/events/week-film",
         "status": "ok",
-        "count": 4
+        "count": 6
       },
       {
         "url": "https://www.douban.com/location/shanghai/events/week-music",
@@ -77,8 +77,8 @@
   },
   "hangzhou": {
     "status": "ok",
-    "checkedAt": "2026-12-07T14:38:34.585Z",
-    "lastSuccessfulAt": "2026-12-07T14:38:34.585Z",
+    "checkedAt": "2026-12-08T04:47:04.974Z",
+    "lastSuccessfulAt": "2026-12-08T04:47:04.974Z",
     "count": 56,
     "sources": [
       {
@@ -115,8 +115,8 @@
   },
   "shenzhen": {
     "status": "ok",
-    "checkedAt": "2026-12-07T14:38:29.098Z",
-    "lastSuccessfulAt": "2026-12-07T14:38:29.098Z",
+    "checkedAt": "2026-12-08T04:47:00.541Z",
+    "lastSuccessfulAt": "2026-12-08T04:47:00.541Z",
     "count": 60,
     "sources": [
       {
@@ -153,9 +153,9 @@
   },
   "beijing": {
     "status": "ok",
-    "checkedAt": "2026-12-07T14:38:21.885Z",
-    "lastSuccessfulAt": "2026-12-07T14:38:21.885Z",
-    "count": 59,
+    "checkedAt": "2026-12-08T04:46:56.114Z",
+    "lastSuccessfulAt": "2026-12-08T04:46:56.114Z",
+    "count": 60,
     "sources": [
       {
         "url": "https://www.douban.com/location/beijing/events/week-all",
