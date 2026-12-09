@@ -1,8 +1,8 @@
 {
   "guangzhou": {
     "status": "ok",
-    "checkedAt": "2026-12-08T04:47:00.527Z",
-    "lastSuccessfulAt": "2026-12-08T04:47:00.527Z",
+    "checkedAt": "2026-12-09T01:38:29.134Z",
+    "lastSuccessfulAt": "2026-12-09T01:38:29.134Z",
     "count": 58,
     "sources": [
       {
@@ -18,7 +18,7 @@
       {
         "url": "https://www.douban.com/location/guangzhou/events/week-film",
         "status": "ok",
-        "count": 0
+        "count": 1
       },
       {
         "url": "https://www.douban.com/location/guangzhou/events/week-music",
@@ -39,9 +39,9 @@
   },
   "shanghai": {
     "status": "ok",
-    "checkedAt": "2026-12-08T04:46:55.934Z",
-    "lastSuccessfulAt": "2026-12-08T04:46:55.934Z",
-    "count": 59,
+    "checkedAt": "2026-12-09T01:38:25.782Z",
+    "lastSuccessfulAt": "2026-12-09T01:38:25.782Z",
+    "count": 60,
     "sources": [
       {
         "url": "https://www.douban.com/location/shanghai/events/week-all",
@@ -51,12 +51,12 @@
       {
         "url": "https://www.douban.com/location/shanghai/events/week-exhibition",
         "status": "ok",
-        "count": 9
+        "count": 10
       },
       {
         "url": "https://www.douban.com/location/shanghai/events/week-film",
         "status": "ok",
-        "count": 6
+        "count": 7
       },
       {
         "url": "https://www.douban.com/location/shanghai/events/week-music",
@@ -77,9 +77,9 @@
   },
   "hangzhou": {
     "status": "ok",
-    "checkedAt": "2026-12-08T04:47:04.974Z",
-    "lastSuccessfulAt": "2026-12-08T04:47:04.974Z",
-    "count": 56,
+    "checkedAt": "2026-12-09T01:38:32.914Z",
+    "lastSuccessfulAt": "2026-12-09T01:38:32.914Z",
+    "count": 58,
     "sources": [
       {
         "url": "https://www.douban.com/location/hangzhou/events/week-all",
@@ -109,20 +109,20 @@
       {
         "url": "https://www.douban.com/location/hangzhou/events/week-party",
         "status": "ok",
-        "count": 6
+        "count": 7
       }
     ]
   },
   "shenzhen": {
     "status": "ok",
-    "checkedAt": "2026-12-08T04:47:00.541Z",
-    "lastSuccessfulAt": "2026-12-08T04:47:00.541Z",
+    "checkedAt": "2026-12-09T01:38:29.503Z",
+    "lastSuccessfulAt": "2026-12-09T01:38:29.503Z",
     "count": 60,
     "sources": [
       {
         "url": "https://www.douban.com/location/shenzhen/events/week-all",
         "status": "ok",
-        "count": 9
+        "count": 10
       },
       {
         "url": "https://www.douban.com/location/shenzhen/events/week-exhibition",
@@ -153,8 +153,8 @@
   },
   "beijing": {
     "status": "ok",
-    "checkedAt": "2026-12-08T04:46:56.114Z",
-    "lastSuccessfulAt": "2026-12-08T04:46:56.114Z",
+    "checkedAt": "2026-12-09T01:38:25.719Z",
+    "lastSuccessfulAt": "2026-12-09T01:38:25.720Z",
     "count": 60,
     "sources": [
       {
@@ -170,7 +170,7 @@
       {
         "url": "https://www.douban.com/location/beijing/events/week-film",
         "status": "ok",
-        "count": 0
+        "count": 1
       },
       {
         "url": "https://www.douban.com/location/beijing/events/week-music",
