@@ -1,14 +1,14 @@
 {
   "guangzhou": {
     "status": "ok",
-    "checkedAt": "2026-12-10T19:12:26.140Z",
-    "lastSuccessfulAt": "2026-12-10T19:12:26.140Z",
-    "count": 56,
+    "checkedAt": "2026-12-11T20:25:59.347Z",
+    "lastSuccessfulAt": "2026-12-11T20:25:59.347Z",
+    "count": 57,
     "sources": [
       {
         "url": "https://www.douban.com/location/guangzhou/events/week-all",
         "status": "ok",
-        "count": 9
+        "count": 10
       },
       {
         "url": "https://www.douban.com/location/guangzhou/events/week-exhibition",
@@ -39,8 +39,8 @@
   },
   "shanghai": {
     "status": "ok",
-    "checkedAt": "2026-12-10T19:12:22.892Z",
-    "lastSuccessfulAt": "2026-12-10T19:12:22.892Z",
+    "checkedAt": "2026-12-11T20:25:56.191Z",
+    "lastSuccessfulAt": "2026-12-11T20:25:56.191Z",
     "count": 60,
     "sources": [
       {
@@ -77,8 +77,8 @@
   },
   "hangzhou": {
     "status": "ok",
-    "checkedAt": "2026-12-10T19:12:29.984Z",
-    "lastSuccessfulAt": "2026-12-10T19:12:29.984Z",
+    "checkedAt": "2026-12-11T20:26:02.770Z",
+    "lastSuccessfulAt": "2026-12-11T20:26:02.770Z",
     "count": 59,
     "sources": [
       {
@@ -109,15 +109,15 @@
       {
         "url": "https://www.douban.com/location/hangzhou/events/week-party",
         "status": "ok",
-        "count": 7
+        "count": 8
       }
     ]
   },
   "shenzhen": {
     "status": "ok",
-    "checkedAt": "2026-12-10T19:12:26.758Z",
-    "lastSuccessfulAt": "2026-12-10T19:12:26.758Z",
-    "count": 60,
+    "checkedAt": "2026-12-11T20:25:59.623Z",
+    "lastSuccessfulAt": "2026-12-11T20:25:59.623Z",
+    "count": 58,
     "sources": [
       {
         "url": "https://www.douban.com/location/shenzhen/events/week-all",
@@ -153,8 +153,8 @@
   },
   "beijing": {
     "status": "ok",
-    "checkedAt": "2026-12-10T19:12:22.651Z",
-    "lastSuccessfulAt": "2026-12-10T19:12:22.651Z",
+    "checkedAt": "2026-12-11T20:25:55.554Z",
+    "lastSuccessfulAt": "2026-12-11T20:25:55.554Z",
     "count": 60,
     "sources": [
       {
