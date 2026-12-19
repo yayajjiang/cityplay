@@ -1,8 +1,8 @@
 {
   "guangzhou": {
     "status": "ok",
-    "checkedAt": "2026-12-18T20:17:42.360Z",
-    "lastSuccessfulAt": "2026-12-18T20:17:42.360Z",
+    "checkedAt": "2026-12-19T09:51:12.232Z",
+    "lastSuccessfulAt": "2026-12-19T09:51:12.232Z",
     "count": 60,
     "sources": [
       {
@@ -39,9 +39,9 @@
   },
   "shanghai": {
     "status": "ok",
-    "checkedAt": "2026-12-18T20:17:39.023Z",
-    "lastSuccessfulAt": "2026-12-18T20:17:39.023Z",
-    "count": 58,
+    "checkedAt": "2026-12-19T09:51:07.234Z",
+    "lastSuccessfulAt": "2026-12-19T09:51:07.234Z",
+    "count": 59,
     "sources": [
       {
         "url": "https://www.douban.com/location/shanghai/events/week-all",
@@ -51,12 +51,12 @@
       {
         "url": "https://www.douban.com/location/shanghai/events/week-exhibition",
         "status": "ok",
-        "count": 9
+        "count": 10
       },
       {
         "url": "https://www.douban.com/location/shanghai/events/week-film",
         "status": "ok",
-        "count": 6
+        "count": 7
       },
       {
         "url": "https://www.douban.com/location/shanghai/events/week-music",
@@ -77,8 +77,8 @@
   },
   "hangzhou": {
     "status": "ok",
-    "checkedAt": "2026-12-18T20:17:45.790Z",
-    "lastSuccessfulAt": "2026-12-18T20:17:45.790Z",
+    "checkedAt": "2026-12-19T09:51:16.775Z",
+    "lastSuccessfulAt": "2026-12-19T09:51:16.775Z",
     "count": 60,
     "sources": [
       {
@@ -115,8 +115,8 @@
   },
   "shenzhen": {
     "status": "ok",
-    "checkedAt": "2026-12-18T20:17:42.516Z",
-    "lastSuccessfulAt": "2026-12-18T20:17:42.516Z",
+    "checkedAt": "2026-12-19T09:51:12.368Z",
+    "lastSuccessfulAt": "2026-12-19T09:51:12.368Z",
     "count": 60,
     "sources": [
       {
@@ -132,7 +132,7 @@
       {
         "url": "https://www.douban.com/location/shenzhen/events/week-film",
         "status": "ok",
-        "count": 1
+        "count": 2
       },
       {
         "url": "https://www.douban.com/location/shenzhen/events/week-music",
@@ -153,8 +153,8 @@
   },
   "beijing": {
     "status": "ok",
-    "checkedAt": "2026-12-18T20:17:38.737Z",
-    "lastSuccessfulAt": "2026-12-18T20:17:38.737Z",
+    "checkedAt": "2026-12-19T09:51:07.724Z",
+    "lastSuccessfulAt": "2026-12-19T09:51:07.724Z",
     "count": 60,
     "sources": [
       {
@@ -170,7 +170,7 @@
       {
         "url": "https://www.douban.com/location/beijing/events/week-film",
         "status": "ok",
-        "count": 2
+        "count": 3
       },
       {
         "url": "https://www.douban.com/location/beijing/events/week-music",
