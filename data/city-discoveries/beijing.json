@@ -443,25 +443,25 @@
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/beijing/events/week-exhibition",
     "discoveredAt": "2026-12-05",
-    "lastSeenAt": "2026-12-20",
+    "lastSeenAt": "2026-12-21",
     "start": "2026-12-12T00:00:00",
     "end": "2027-03-10T23:59:00",
     "location": "北京 东城区 嘉德艺术中心 王府井大街1号",
     "price": "60.0元"
   },
   {
-    "id": "4c327329fd7f6a7e9185",
+    "id": "c33dd1c472aec0139f68",
     "city": "beijing",
-    "title": "《沙丘3》北京观影【贤Movie616期】",
+    "title": "用催眠干预你的心理问题（免费）",
     "category": "其他",
-    "url": "https://www.douban.com/event/38234154/",
+    "url": "https://www.douban.com/event/38110361/",
     "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/beijing/events/week-all",
+    "sourceUrl": "https://www.douban.com/location/beijing/events/week-party",
     "discoveredAt": "2026-12-16",
-    "lastSeenAt": "2026-12-20",
-    "start": "2026-12-21T14:00:00",
-    "end": "2026-12-21T16:51:00",
-    "location": "北京 朝阳区 儒意影城（CBD万达广场IMAX店）",
+    "lastSeenAt": "2026-12-18",
+    "start": "2026-11-21T14:00:00",
+    "end": "2027-02-18T16:00:00",
+    "location": "北京 朝阳区 星悦广场",
     "price": "免费"
   },
   {
@@ -495,19 +495,19 @@
     "price": "298.00元起"
   },
   {
-    "id": "c33dd1c472aec0139f68",
+    "id": "fa343d7ddb368898089e",
     "city": "beijing",
-    "title": "用催眠干预你的心理问题（免费）",
+    "title": "致敬巨匠：尼古拉·费欣绘画精品展",
     "category": "其他",
-    "url": "https://www.douban.com/event/38110361/",
+    "url": "https://www.douban.com/event/38016090/",
     "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/beijing/events/week-party",
-    "discoveredAt": "2026-12-16",
-    "lastSeenAt": "2026-12-18",
-    "start": "2026-11-21T14:00:00",
-    "end": "2027-02-18T16:00:00",
-    "location": "北京 朝阳区 星悦广场",
-    "price": "免费"
+    "sourceUrl": "https://www.douban.com/location/beijing/events/week-all",
+    "discoveredAt": "2026-12-15",
+    "lastSeenAt": "2026-12-21",
+    "start": "2026-12-22T09:00:00",
+    "end": "2027-02-14T17:00:00",
+    "location": "北京 东城区 中国美术馆·致敬巨匠·尼古拉·费欣绘画精品展 五四大街1号中国美术馆",
+    "price": "60.0元起"
   },
   {
     "id": "37918b6c3ea3ea598fad",
@@ -540,19 +540,19 @@
     "price": "10.0元起"
   },
   {
-    "id": "fa343d7ddb368898089e",
+    "id": "327123dc6dc4a1a9a7d2",
     "city": "beijing",
-    "title": "致敬巨匠：尼古拉·费欣绘画精品展",
+    "title": "每周末演讲口才聚会活动，以言会友，锻炼口才，提升交际！",
     "category": "其他",
-    "url": "https://www.douban.com/event/38016090/",
+    "url": "https://www.douban.com/event/38014522/",
     "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/beijing/events/week-all",
+    "sourceUrl": "https://www.douban.com/location/beijing/events/week-party",
     "discoveredAt": "2026-12-15",
     "lastSeenAt": "2026-12-21",
-    "start": "2026-12-22T09:00:00",
-    "end": "2027-02-14T17:00:00",
-    "location": "北京 东城区 中国美术馆·致敬巨匠·尼古拉·费欣绘画精品展 五四大街1号中国美术馆",
-    "price": "60.0元起"
+    "start": "2026-11-28T18:00:00",
+    "end": "2027-02-26T21:00:00",
+    "location": "北京 丰台区 南三环宋家庄地铁楼上扑满山大厦2号楼907",
+    "price": "免费"
   },
   {
     "id": "84d830bba1451a7bb21a",
@@ -585,18 +585,18 @@
     "price": "158.00元"
   },
   {
-    "id": "327123dc6dc4a1a9a7d2",
+    "id": "190a4c046b3e1ad26dc8",
     "city": "beijing",
-    "title": "每周末演讲口才聚会活动，以言会友，锻炼口才，提升交际！",
+    "title": "周末茶话｜聊生活，遇知音",
     "category": "其他",
-    "url": "https://www.douban.com/event/38014522/",
+    "url": "https://www.douban.com/event/37782697/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/beijing/events/week-party",
-    "discoveredAt": "2026-12-15",
+    "discoveredAt": "2026-12-14",
     "lastSeenAt": "2026-12-21",
-    "start": "2026-11-28T18:00:00",
-    "end": "2027-02-26T21:00:00",
-    "location": "北京 丰台区 南三环宋家庄地铁楼上扑满山大厦2号楼907",
+    "start": "2026-11-01T14:00:00",
+    "end": "2027-01-17T17:00:00",
+    "location": "北京 海淀区 北京海定区田村地铁站西行300米茶楼",
     "price": "免费"
   },
   {
@@ -630,18 +630,18 @@
     "price": "168.00元"
   },
   {
-    "id": "190a4c046b3e1ad26dc8",
+    "id": "9076bb6cea257c65b755",
     "city": "beijing",
-    "title": "周末茶话｜聊生活，遇知音",
+    "title": "周三晚｜ 国贸『嗨Fun音综-KTV随心麦』游戏PK+自由嗨唱",
     "category": "其他",
-    "url": "https://www.douban.com/event/37782697/",
+    "url": "https://www.douban.com/event/38200677/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/beijing/events/week-party",
     "discoveredAt": "2026-12-14",
     "lastSeenAt": "2026-12-21",
-    "start": "2026-11-01T14:00:00",
-    "end": "2027-01-17T17:00:00",
-    "location": "北京 海淀区 北京海定区田村地铁站西行300米茶楼",
+    "start": "2026-12-06T19:30:00",
+    "end": "2027-01-31T22:00:00",
+    "location": "北京 东城区 崇文门地铁口",
     "price": "免费"
   },
   {
@@ -675,19 +675,19 @@
     "price": "49.0元起"
   },
   {
-    "id": "9076bb6cea257c65b755",
+    "id": "11c68c836c2dfe97d777",
     "city": "beijing",
-    "title": "周三晚｜ 国贸『嗨Fun音综-KTV随心麦』游戏PK+自由嗨唱",
+    "title": "惊讶喜剧丨综艺卡司领衔精品秀丨周中开放麦丨老牌优质俱乐部不踩雷高复购丨东四",
     "category": "其他",
-    "url": "https://www.douban.com/event/38200677/",
+    "url": "https://www.douban.com/event/37691461/",
     "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/beijing/events/week-party",
-    "discoveredAt": "2026-12-14",
+    "sourceUrl": "https://www.douban.com/location/beijing/events/week-all",
+    "discoveredAt": "2026-12-13",
     "lastSeenAt": "2026-12-21",
-    "start": "2026-12-06T19:30:00",
-    "end": "2027-01-31T22:00:00",
-    "location": "北京 东城区 崇文门地铁口",
-    "price": "免费"
+    "start": "2026-12-21T18:00:00",
+    "end": "2026-12-27T19:00:00",
+    "location": "北京 东城区 惊讶喜剧脱口秀-北京 南阳胡同6号南阳共享际",
+    "price": "48.00元起"
   },
   {
     "id": "8712d71ea66c4dbdb67f",
@@ -720,19 +720,19 @@
     "price": "免费"
   },
   {
-    "id": "11c68c836c2dfe97d777",
+    "id": "884eac71f1962514232d",
     "city": "beijing",
-    "title": "惊讶喜剧丨综艺卡司领衔精品秀丨周中开放麦丨老牌优质俱乐部不踩雷高复购丨东四",
+    "title": "生活畅谈｜谈谈生活，邂逅友谊",
     "category": "其他",
-    "url": "https://www.douban.com/event/37691461/",
+    "url": "https://www.douban.com/event/37782972/",
     "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/beijing/events/week-all",
+    "sourceUrl": "https://www.douban.com/location/beijing/events/week-party",
     "discoveredAt": "2026-12-13",
     "lastSeenAt": "2026-12-21",
-    "start": "2026-12-21T18:00:00",
-    "end": "2026-12-27T19:00:00",
-    "location": "北京 东城区 惊讶喜剧脱口秀-北京 南阳胡同6号南阳共享际",
-    "price": "48.00元起"
+    "start": "2026-11-01T14:00:00",
+    "end": "2027-01-17T17:00:00",
+    "location": "北京 石景山区 北京市石景山区杨庄地铁站（6号线）南行700米茶楼",
+    "price": "免费"
   },
   {
     "id": "8e4dd041b3d8700ee88f",
@@ -765,18 +765,18 @@
     "price": "免费"
   },
   {
-    "id": "884eac71f1962514232d",
+    "id": "aaf3906ef4df3da4564c",
     "city": "beijing",
-    "title": "生活畅谈｜谈谈生活，邂逅友谊",
+    "title": "【周五?微卡颜?微醺局】90后",
     "category": "其他",
-    "url": "https://www.douban.com/event/37782972/",
+    "url": "https://www.douban.com/event/38200829/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/beijing/events/week-party",
     "discoveredAt": "2026-12-13",
     "lastSeenAt": "2026-12-21",
-    "start": "2026-11-01T14:00:00",
-    "end": "2027-01-17T17:00:00",
-    "location": "北京 石景山区 北京市石景山区杨庄地铁站（6号线）南行700米茶楼",
+    "start": "2026-12-04T19:30:00",
+    "end": "2027-01-22T21:00:00",
+    "location": "北京 东城区 崇文门地铁口",
     "price": "免费"
   },
   {
@@ -808,21 +808,6 @@
     "end": "2027-03-28T23:59:59",
     "location": "北京 大兴区 三元牛奶工厂探秘研学 瀛昌路8号",
     "price": "80.00元"
-  },
-  {
-    "id": "aaf3906ef4df3da4564c",
-    "city": "beijing",
-    "title": "【周五?微卡颜?微醺局】90后",
-    "category": "其他",
-    "url": "https://www.douban.com/event/38200829/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/beijing/events/week-party",
-    "discoveredAt": "2026-12-13",
-    "lastSeenAt": "2026-12-21",
-    "start": "2026-12-04T19:30:00",
-    "end": "2027-01-22T21:00:00",
-    "location": "北京 东城区 崇文门地铁口",
-    "price": "免费"
   },
   {
     "id": "159bf32ca4999cbc9307",

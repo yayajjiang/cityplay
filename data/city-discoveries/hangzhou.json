@@ -1,18 +1,33 @@
 [
   {
-    "id": "6f33a7922f3d7c3fe79d",
+    "id": "8e4d8928618bda2951d8",
     "city": "hangzhou",
-    "title": "【圣诞活动】杭州必看【99元起】基尼斯话剧金榜作品《花见小馆》杀人案 | 沉浸式悬疑庭互动庭审剧·杭州限定",
+    "title": "仙人掌喜剧 |爆笑脱口秀/即兴喜剧秀【梦想小镇·ALL IN喜剧公园】",
     "category": "演出",
-    "url": "https://www.douban.com/event/37544730/",
+    "url": "https://www.douban.com/event/36828345/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-all",
     "discoveredAt": "2026-12-21",
     "lastSeenAt": "2026-12-21",
-    "start": "2026-12-25T19:20:00",
-    "end": "2027-01-03T19:45:00",
-    "location": "杭州 萧山区 爪马世界 拾久街与亚运村路交叉口亚奥万象天地商场北区2楼L235（裕莲茶楼楼上、近1号门）",
-    "price": "9.90元起"
+    "start": "2026-12-24T19:30:00",
+    "end": "2026-12-31T22:30:00",
+    "location": "杭州 余杭区 ALL IN 喜剧公园-梦想小镇店 仓前街道创业大街30幢",
+    "price": "128.00元"
+  },
+  {
+    "id": "cea9718a0868ea3154c2",
+    "city": "hangzhou",
+    "title": "半亩方塘读书会303期：鲁迅《阿Q正传》",
+    "category": "图书",
+    "url": "https://www.douban.com/event/38242587/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-party",
+    "discoveredAt": "2026-12-21",
+    "lastSeenAt": "2026-12-21",
+    "start": "2026-12-27T13:30:00",
+    "end": "2026-12-27T17:00:00",
+    "location": "杭州 上城区 百井坊巷97号 MBOOK Cafe",
+    "price": "免费"
   },
   {
     "id": "12d8e76f7cb53661581e",
@@ -58,21 +73,6 @@
     "end": "2026-12-23T20:00:00",
     "location": "杭州 上城区 【官方售票】德寿夜宴·杭州德寿宫夜游 望江路228号南宋德寿宫遗址博物馆",
     "price": "220.00元起"
-  },
-  {
-    "id": "2bd6d88d268e501362a8",
-    "city": "hangzhou",
-    "title": "读书会 | 刺猬的优雅",
-    "category": "图书",
-    "url": "https://www.douban.com/event/38171011/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-party",
-    "discoveredAt": "2026-11-14",
-    "lastSeenAt": "2026-12-21",
-    "start": "2026-11-14T10:30:00",
-    "end": "2027-01-23T14:00:00",
-    "location": "杭州 上城区 星巴克(赞成中心店)",
-    "price": "免费"
   },
   {
     "id": "e6299dbaa4cc934fce0e",
@@ -135,6 +135,21 @@
     "price": "180.0元起"
   },
   {
+    "id": "2bd6d88d268e501362a8",
+    "city": "hangzhou",
+    "title": "读书会 | 刺猬的优雅",
+    "category": "图书",
+    "url": "https://www.douban.com/event/38171011/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-party",
+    "discoveredAt": "2026-11-14",
+    "lastSeenAt": "2026-12-21",
+    "start": "2026-11-14T10:30:00",
+    "end": "2027-01-23T14:00:00",
+    "location": "杭州 上城区 星巴克(赞成中心店)",
+    "price": "免费"
+  },
+  {
     "id": "b031b17737e1affc1038",
     "city": "hangzhou",
     "title": "第55届不熟艺术书展杭州站盲鸟票开售",
@@ -180,18 +195,18 @@
     "price": "免费"
   },
   {
-    "id": "8c35c79a66313638a510",
+    "id": "9855259a127754c08de3",
     "city": "hangzhou",
-    "title": "【早鸟六折】钱塘 · 听见世界 | 维也纳皇家管弦乐团2027新年音乐会【租场】",
+    "title": "维也纳圆舞曲乐团新年音乐会",
     "category": "演出",
-    "url": "https://www.douban.com/event/37962622/",
+    "url": "https://www.douban.com/event/37961993/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-music",
     "discoveredAt": "2026-12-21",
     "lastSeenAt": "2026-12-21",
-    "start": "2026-12-26T19:30:00",
-    "end": "2026-12-26T21:30:00",
-    "location": "杭州 钱塘区 金沙湖大剧院 金沙大道与怀柔巷交叉口",
+    "start": "2026-12-28T19:30:00",
+    "end": "2026-12-28T20:30:00",
+    "location": "杭州 上城区 杭州大剧院 钱江新城新业路39号",
     "price": "180.0元起"
   },
   {
@@ -225,19 +240,19 @@
     "price": "1元(请提前咨询报名)"
   },
   {
-    "id": "c90007a46feedd2ccfc9",
+    "id": "8c35c79a66313638a510",
     "city": "hangzhou",
-    "title": "浙江交响乐团2026音乐季-浙江交响乐团2027新年音乐会",
+    "title": "【早鸟六折】钱塘 · 听见世界 | 维也纳皇家管弦乐团2027新年音乐会【租场】",
     "category": "演出",
-    "url": "https://www.douban.com/event/38203666/",
+    "url": "https://www.douban.com/event/37962622/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-music",
     "discoveredAt": "2026-12-21",
     "lastSeenAt": "2026-12-21",
-    "start": "2026-12-27T19:30:00",
-    "end": "2026-12-27T20:30:00",
-    "location": "杭州 拱墅区 杭州运河大剧院 桥弄街399号",
-    "price": "80.0元起"
+    "start": "2026-12-26T19:30:00",
+    "end": "2026-12-26T21:30:00",
+    "location": "杭州 钱塘区 金沙湖大剧院 金沙大道与怀柔巷交叉口",
+    "price": "180.0元起"
   },
   {
     "id": "4fd7dc2564bf82062be5",
@@ -270,19 +285,19 @@
     "price": "免费"
   },
   {
-    "id": "86ef1e119a12866f9100",
+    "id": "c90007a46feedd2ccfc9",
     "city": "hangzhou",
-    "title": "2026黄龄「调儿啷铛 」巡回音乐会·杭州站",
+    "title": "浙江交响乐团2026音乐季-浙江交响乐团2027新年音乐会",
     "category": "演出",
-    "url": "https://www.douban.com/event/38205436/",
+    "url": "https://www.douban.com/event/38203666/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-music",
     "discoveredAt": "2026-12-21",
     "lastSeenAt": "2026-12-21",
-    "start": "2026-12-27T19:00:00",
-    "end": "2026-12-27T21:00:00",
-    "location": "杭州 西湖区 浙江省人民大会堂 省府路9号",
-    "price": "380.0元起"
+    "start": "2026-12-27T19:30:00",
+    "end": "2026-12-27T20:30:00",
+    "location": "杭州 拱墅区 杭州运河大剧院 桥弄街399号",
+    "price": "80.0元起"
   },
   {
     "id": "f66b1f710cc2d279c606",
@@ -315,19 +330,19 @@
     "price": "1000元(单人起)"
   },
   {
-    "id": "e41ded81c33a0d40881f",
+    "id": "86ef1e119a12866f9100",
     "city": "hangzhou",
-    "title": "杭州大剧院管风琴系列VOL.64知识音乐会《音乐与情绪社会一众声回响》",
+    "title": "2026黄龄「调儿啷铛 」巡回音乐会·杭州站",
     "category": "演出",
-    "url": "https://www.douban.com/event/38042102/",
+    "url": "https://www.douban.com/event/38205436/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-music",
     "discoveredAt": "2026-12-21",
     "lastSeenAt": "2026-12-21",
-    "start": "2026-11-20T19:30:00",
-    "end": "2026-12-25T20:00:00",
-    "location": "杭州 上城区 杭州大剧院 钱江新城新业路39号",
-    "price": "100.0元起"
+    "start": "2026-12-27T19:00:00",
+    "end": "2026-12-27T21:00:00",
+    "location": "杭州 西湖区 浙江省人民大会堂 省府路9号",
+    "price": "380.0元起"
   },
   {
     "id": "1d25fb80ca8aba995f1a",
@@ -360,19 +375,19 @@
     "price": "129元(请提前咨询报名)"
   },
   {
-    "id": "e3506c561c4e4c16b1a0",
+    "id": "6f33a7922f3d7c3fe79d",
     "city": "hangzhou",
-    "title": "【二狗推荐】一支麦喜剧专场季｜杭州每周爆笑脱口秀｜西湖精选放松互动解压沉浸式",
+    "title": "【圣诞活动】杭州必看【99元起】基尼斯话剧金榜作品《花见小馆》杀人案 | 沉浸式悬疑庭互动庭审剧·杭州限定",
     "category": "演出",
-    "url": "https://www.douban.com/event/37570581/",
+    "url": "https://www.douban.com/event/37544730/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-all",
-    "discoveredAt": "2026-12-20",
+    "discoveredAt": "2026-12-21",
     "lastSeenAt": "2026-12-21",
-    "start": "2026-12-21T17:00:00",
-    "end": "2026-12-31T21:30:00",
-    "location": "杭州 上城区 一支麦小剧场脱口秀｜6楼西湖工联CC 延安路292号工联CC6层614号",
-    "price": "39.00元起"
+    "start": "2026-12-25T19:20:00",
+    "end": "2027-01-03T19:45:00",
+    "location": "杭州 萧山区 爪马世界 拾久街与亚运村路交叉口亚奥万象天地商场北区2楼L235（裕莲茶楼楼上、近1号门）",
+    "price": "9.90元起"
   },
   {
     "id": "8022f518475c8f54060f",
@@ -405,19 +420,19 @@
     "price": "199.00元起"
   },
   {
-    "id": "237397138d801eee2eb2",
+    "id": "e41ded81c33a0d40881f",
     "city": "hangzhou",
-    "title": "【特惠】印象西湖·最忆是杭州大型水上实景演出",
+    "title": "杭州大剧院管风琴系列VOL.64知识音乐会《音乐与情绪社会一众声回响》",
     "category": "演出",
-    "url": "https://www.douban.com/event/36286690/",
+    "url": "https://www.douban.com/event/38042102/",
     "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-all",
-    "discoveredAt": "2026-12-20",
+    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-music",
+    "discoveredAt": "2026-12-21",
     "lastSeenAt": "2026-12-21",
-    "start": "2026-12-21T19:40:00",
-    "end": "2026-12-30T20:35:00",
-    "location": "杭州 西湖区 【官方售票】印象西湖·最忆是杭州 西湖街道北山路82号岳庙对面",
-    "price": "380.00元起"
+    "start": "2026-11-20T19:30:00",
+    "end": "2026-12-25T20:00:00",
+    "location": "杭州 上城区 杭州大剧院 钱江新城新业路39号",
+    "price": "100.0元起"
   },
   {
     "id": "857a2427ae3496099fa5",
@@ -450,19 +465,19 @@
     "price": "299.00元"
   },
   {
-    "id": "c77edcdeee48d4bc6ea5",
+    "id": "e3506c561c4e4c16b1a0",
     "city": "hangzhou",
-    "title": "[杭州]武林夜市必看打卡·吉他弹唱“民谣之夜”live现场演唱会",
+    "title": "【二狗推荐】一支麦喜剧专场季｜杭州每周爆笑脱口秀｜西湖精选放松互动解压沉浸式",
     "category": "演出",
-    "url": "https://www.douban.com/event/38128811/",
+    "url": "https://www.douban.com/event/37570581/",
     "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-music",
+    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-all",
     "discoveredAt": "2026-12-20",
-    "lastSeenAt": "2026-12-20",
-    "start": "2026-12-26T15:00:00",
-    "end": "2026-12-26T16:00:00",
-    "location": "杭州 拱墅区 浙江省文化馆小剧场 武林路77号",
-    "price": "80.0元起"
+    "lastSeenAt": "2026-12-21",
+    "start": "2026-12-21T17:00:00",
+    "end": "2026-12-31T21:30:00",
+    "location": "杭州 上城区 一支麦小剧场脱口秀｜6楼西湖工联CC 延安路292号工联CC6层614号",
+    "price": "39.00元起"
   },
   {
     "id": "3be91520467bb1c71657",
@@ -495,19 +510,19 @@
     "price": "399.00元"
   },
   {
-    "id": "fc8f3c43de189ce0001f",
+    "id": "237397138d801eee2eb2",
     "city": "hangzhou",
-    "title": "2026「良辰·寄歌此夜」良辰国风杭州音乐会(阵容：西瓜JUN/不才/小时姑娘/云之泣等)",
+    "title": "【特惠】印象西湖·最忆是杭州大型水上实景演出",
     "category": "演出",
-    "url": "https://www.douban.com/event/38148534/",
+    "url": "https://www.douban.com/event/36286690/",
     "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-music",
+    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-all",
     "discoveredAt": "2026-12-20",
-    "lastSeenAt": "2026-12-20",
-    "start": "2026-12-26T19:00:00",
-    "end": "2026-12-26T22:00:00",
-    "location": "杭州 西湖区 浙江省人民大会堂 省府路9号",
-    "price": "188.0元起"
+    "lastSeenAt": "2026-12-21",
+    "start": "2026-12-21T19:40:00",
+    "end": "2026-12-30T20:35:00",
+    "location": "杭州 西湖区 【官方售票】印象西湖·最忆是杭州 西湖街道北山路82号岳庙对面",
+    "price": "380.00元起"
   },
   {
     "id": "0d123c4a9712a17b1fea",
@@ -540,19 +555,19 @@
     "price": "399.00元"
   },
   {
-    "id": "077efabd7152be0fd629",
+    "id": "c77edcdeee48d4bc6ea5",
     "city": "hangzhou",
-    "title": "[杭州]六重奏·《复仇者联盟/星际穿越》超燃影视作品主题音乐会",
+    "title": "[杭州]武林夜市必看打卡·吉他弹唱“民谣之夜”live现场演唱会",
     "category": "演出",
-    "url": "https://www.douban.com/event/38170592/",
+    "url": "https://www.douban.com/event/38128811/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-music",
     "discoveredAt": "2026-12-20",
     "lastSeenAt": "2026-12-20",
-    "start": "2026-12-26T19:30:00",
-    "end": "2026-12-26T20:30:00",
+    "start": "2026-12-26T15:00:00",
+    "end": "2026-12-26T16:00:00",
     "location": "杭州 拱墅区 浙江省文化馆小剧场 武林路77号",
-    "price": "100.0元起"
+    "price": "80.0元起"
   },
   {
     "id": "65b52c51083dc90bb69b",
@@ -585,19 +600,19 @@
     "price": "59元(单人单期（不含餐费）)"
   },
   {
-    "id": "f91a944ce60ced688d18",
+    "id": "fc8f3c43de189ce0001f",
     "city": "hangzhou",
-    "title": "会说笑喜剧｜爆笑拼盘脱口秀 全国大咖云集",
+    "title": "2026「良辰·寄歌此夜」良辰国风杭州音乐会(阵容：西瓜JUN/不才/小时姑娘/云之泣等)",
     "category": "演出",
-    "url": "https://www.douban.com/event/34815097/",
+    "url": "https://www.douban.com/event/38148534/",
     "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-all",
-    "discoveredAt": "2026-12-19",
-    "lastSeenAt": "2026-12-21",
-    "start": "2026-12-23T19:30:00",
-    "end": "2027-01-16T21:00:00",
-    "location": "杭州 上城区 会说笑脱口秀-来福士总店 来福士中心7楼会说笑脱口秀剧场（江锦路地铁站b1口步行200米）",
-    "price": "118.00元起"
+    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-music",
+    "discoveredAt": "2026-12-20",
+    "lastSeenAt": "2026-12-20",
+    "start": "2026-12-26T19:00:00",
+    "end": "2026-12-26T22:00:00",
+    "location": "杭州 西湖区 浙江省人民大会堂 省府路9号",
+    "price": "188.0元起"
   },
   {
     "id": "a45830a6db1a6a2361e6",
@@ -615,19 +630,19 @@
     "price": "198.00元"
   },
   {
-    "id": "089e43f3adf0355184ed",
+    "id": "077efabd7152be0fd629",
     "city": "hangzhou",
-    "title": "苏州评弹·杭州本土沉浸式茶馆演出(大华书场)",
+    "title": "[杭州]六重奏·《复仇者联盟/星际穿越》超燃影视作品主题音乐会",
     "category": "演出",
-    "url": "https://www.douban.com/event/34815376/",
+    "url": "https://www.douban.com/event/38170592/",
     "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-all",
-    "discoveredAt": "2026-12-19",
-    "lastSeenAt": "2026-12-21",
-    "start": "2026-12-21T13:15:00",
-    "end": "2027-01-30T15:15:00",
-    "location": "杭州 上城区 杭州市·笑海相声会馆 青年路48号大华书场2楼",
-    "price": "30.00元"
+    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-music",
+    "discoveredAt": "2026-12-20",
+    "lastSeenAt": "2026-12-20",
+    "start": "2026-12-26T19:30:00",
+    "end": "2026-12-26T20:30:00",
+    "location": "杭州 拱墅区 浙江省文化馆小剧场 武林路77号",
+    "price": "100.0元起"
   },
   {
     "id": "5be16b1495727ed8a43e",
@@ -645,19 +660,19 @@
     "price": "158.00元"
   },
   {
-    "id": "9b5f8766763f9ab58764",
+    "id": "f91a944ce60ced688d18",
     "city": "hangzhou",
-    "title": "【当日可定】杭州宋城千古情演出票（含景区）（凭身份证入园）",
+    "title": "会说笑喜剧｜爆笑拼盘脱口秀 全国大咖云集",
     "category": "演出",
-    "url": "https://www.douban.com/event/37646887/",
+    "url": "https://www.douban.com/event/34815097/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-all",
     "discoveredAt": "2026-12-19",
     "lastSeenAt": "2026-12-21",
-    "start": "2026-12-21T14:00:00",
-    "end": "2026-12-31T20:20:00",
-    "location": "杭州 西湖区 【官方售票】杭州宋城千古情 之江路148号杭州宋城千古情",
-    "price": "99.0元起"
+    "start": "2026-12-23T19:30:00",
+    "end": "2027-01-16T21:00:00",
+    "location": "杭州 上城区 会说笑脱口秀-来福士总店 来福士中心7楼会说笑脱口秀剧场（江锦路地铁站b1口步行200米）",
+    "price": "118.00元起"
   },
   {
     "id": "6964597e7b74a0274b8c",
@@ -675,19 +690,19 @@
     "price": "168.0元起"
   },
   {
-    "id": "e27dd182d3e8ce38573e",
+    "id": "089e43f3adf0355184ed",
     "city": "hangzhou",
-    "title": "仙人掌喜剧 |【杭州大剧院】脱口秀、漫才、即兴喜剧盲盒秀",
+    "title": "苏州评弹·杭州本土沉浸式茶馆演出(大华书场)",
     "category": "演出",
-    "url": "https://www.douban.com/event/37130691/",
+    "url": "https://www.douban.com/event/34815376/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-all",
     "discoveredAt": "2026-12-19",
     "lastSeenAt": "2026-12-21",
-    "start": "2026-12-23T19:30:00",
-    "end": "2026-12-30T20:40:00",
-    "location": "杭州 上城区 仙人掌喜剧脱口秀-杭州大剧院 新业路39号杭州大剧院·悦亮之家",
-    "price": "26.60元起"
+    "start": "2026-12-21T13:15:00",
+    "end": "2027-01-30T15:15:00",
+    "location": "杭州 上城区 杭州市·笑海相声会馆 青年路48号大华书场2楼",
+    "price": "30.00元"
   },
   {
     "id": "2ff95f210c849b9ee3d2",
@@ -705,19 +720,19 @@
     "price": "128.00元"
   },
   {
-    "id": "da14b56228bf311e73fb",
+    "id": "e27dd182d3e8ce38573e",
     "city": "hangzhou",
-    "title": "[特价秒杀]钱塘 · 听见世界 | 维也纳皇家管弦乐团2027新年音乐会",
+    "title": "仙人掌喜剧 |【杭州大剧院】脱口秀、漫才、即兴喜剧盲盒秀",
     "category": "演出",
-    "url": "https://www.douban.com/event/38201608/",
+    "url": "https://www.douban.com/event/37130691/",
     "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-music",
+    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-all",
     "discoveredAt": "2026-12-19",
     "lastSeenAt": "2026-12-21",
-    "start": "2026-12-26T19:30:00",
-    "end": "2026-12-26T21:30:00",
-    "location": "杭州 钱塘区 金沙湖大剧院 金沙大道与怀柔巷交叉口",
-    "price": "380.0元起"
+    "start": "2026-12-23T19:30:00",
+    "end": "2026-12-30T20:40:00",
+    "location": "杭州 上城区 仙人掌喜剧脱口秀-杭州大剧院 新业路39号杭州大剧院·悦亮之家",
+    "price": "26.60元起"
   },
   {
     "id": "9e812519c32049044b92",
@@ -733,6 +748,36 @@
     "end": "2027-08-31T23:59:00",
     "location": "杭州 西湖区 灵境花园·郭培高定服装艺术特展 西湖街道玉皇山路73-1号中国丝绸博物馆·时装馆",
     "price": "78.0元起"
+  },
+  {
+    "id": "9b5f8766763f9ab58764",
+    "city": "hangzhou",
+    "title": "【当日可定】杭州宋城千古情演出票（含景区）（凭身份证入园）",
+    "category": "演出",
+    "url": "https://www.douban.com/event/37646887/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-all",
+    "discoveredAt": "2026-12-19",
+    "lastSeenAt": "2026-12-21",
+    "start": "2026-12-21T14:00:00",
+    "end": "2026-12-31T20:20:00",
+    "location": "杭州 西湖区 【官方售票】杭州宋城千古情 之江路148号杭州宋城千古情",
+    "price": "99.0元起"
+  },
+  {
+    "id": "da14b56228bf311e73fb",
+    "city": "hangzhou",
+    "title": "[特价秒杀]钱塘 · 听见世界 | 维也纳皇家管弦乐团2027新年音乐会",
+    "category": "演出",
+    "url": "https://www.douban.com/event/38201608/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-music",
+    "discoveredAt": "2026-12-19",
+    "lastSeenAt": "2026-12-21",
+    "start": "2026-12-26T19:30:00",
+    "end": "2026-12-26T21:30:00",
+    "location": "杭州 钱塘区 金沙湖大剧院 金沙大道与怀柔巷交叉口",
+    "price": "380.0元起"
   },
   {
     "id": "9f724ebaa1caa1be4987",
@@ -853,50 +898,5 @@
     "end": "2027-01-03T22:00:00",
     "location": "杭州 萧山区 爪马世界 拾久街与亚运村路交叉口亚奥万象天地商场北区2楼L235（裕莲茶楼楼上、近1号门）",
     "price": "9.90元起"
-  },
-  {
-    "id": "99c869f07cb8172dc758",
-    "city": "hangzhou",
-    "title": "2026「良辰·烟火知音 」国风女声杭州音乐会(阵容：浅影阿/叶炫清/平生不晚等)",
-    "category": "演出",
-    "url": "https://www.douban.com/event/38138125/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-music",
-    "discoveredAt": "2026-12-18",
-    "lastSeenAt": "2026-12-21",
-    "start": "2026-12-25T18:00:00",
-    "end": "2026-12-25T21:00:00",
-    "location": "杭州 西湖区 浙江省人民大会堂 省府路9号",
-    "price": "188.0元起"
-  },
-  {
-    "id": "583739cee441f17f884c",
-    "city": "hangzhou",
-    "title": "吕鑫×西子室内乐团民族圣诞狂欢夜",
-    "category": "演出",
-    "url": "https://www.douban.com/event/38188559/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-music",
-    "discoveredAt": "2026-12-18",
-    "lastSeenAt": "2026-12-21",
-    "start": "2026-12-25T19:30:00",
-    "end": "2026-12-25T21:00:00",
-    "location": "杭州 上城区 文小艺西子音乐厅 同协路1279号西子智慧产业园3幢3层",
-    "price": "179.0元起"
-  },
-  {
-    "id": "fa8a27d269663e4743e2",
-    "city": "hangzhou",
-    "title": "杭州大剧院管风琴系列VOL.65 知识音乐会 《音乐与天文学——宇宙的和谐》",
-    "category": "演出",
-    "url": "https://www.douban.com/event/37989783/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-music",
-    "discoveredAt": "2026-12-18",
-    "lastSeenAt": "2026-12-21",
-    "start": "2026-12-25T19:30:00",
-    "end": "2026-12-25T20:00:00",
-    "location": "杭州 上城区 杭州大剧院 钱江新城新业路39号",
-    "price": "100.0元起"
   }
 ]
