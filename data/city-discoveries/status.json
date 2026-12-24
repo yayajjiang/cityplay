@@ -1,8 +1,8 @@
 {
   "guangzhou": {
     "status": "ok",
-    "checkedAt": "2026-12-24T11:09:17.522Z",
-    "lastSuccessfulAt": "2026-12-24T11:09:17.522Z",
+    "checkedAt": "2026-12-24T21:00:00.276Z",
+    "lastSuccessfulAt": "2026-12-24T21:00:00.276Z",
     "count": 60,
     "sources": [
       {
@@ -39,8 +39,8 @@
   },
   "shanghai": {
     "status": "ok",
-    "checkedAt": "2026-12-24T11:09:12.873Z",
-    "lastSuccessfulAt": "2026-12-24T11:09:12.873Z",
+    "checkedAt": "2026-12-24T20:59:56.871Z",
+    "lastSuccessfulAt": "2026-12-24T20:59:56.871Z",
     "count": 60,
     "sources": [
       {
@@ -77,8 +77,8 @@
   },
   "hangzhou": {
     "status": "ok",
-    "checkedAt": "2026-12-24T11:09:22.444Z",
-    "lastSuccessfulAt": "2026-12-24T11:09:22.444Z",
+    "checkedAt": "2026-12-24T21:00:03.678Z",
+    "lastSuccessfulAt": "2026-12-24T21:00:03.678Z",
     "count": 60,
     "sources": [
       {
@@ -115,8 +115,8 @@
   },
   "shenzhen": {
     "status": "ok",
-    "checkedAt": "2026-12-24T11:09:17.831Z",
-    "lastSuccessfulAt": "2026-12-24T11:09:17.831Z",
+    "checkedAt": "2026-12-24T21:00:00.231Z",
+    "lastSuccessfulAt": "2026-12-24T21:00:00.231Z",
     "count": 60,
     "sources": [
       {
@@ -153,8 +153,8 @@
   },
   "beijing": {
     "status": "ok",
-    "checkedAt": "2026-12-24T11:09:13.794Z",
-    "lastSuccessfulAt": "2026-12-24T11:09:13.794Z",
+    "checkedAt": "2026-12-24T20:59:56.665Z",
+    "lastSuccessfulAt": "2026-12-24T20:59:56.665Z",
     "count": 60,
     "sources": [
       {
