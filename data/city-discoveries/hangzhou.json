@@ -720,21 +720,6 @@
     "price": "78.0元起"
   },
   {
-    "id": "420bb0811d1349121477",
-    "city": "hangzhou",
-    "title": "钱塘 · 听见世界 | 《劳伦斯先生》坂本龙一经典名曲音乐会",
-    "category": "演出",
-    "url": "https://www.douban.com/event/38080306/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-music",
-    "discoveredAt": "2026-12-24",
-    "lastSeenAt": "2026-12-25",
-    "start": "2026-12-25T19:30:00",
-    "end": "2026-12-25T21:00:00",
-    "location": "杭州 钱塘区 金沙湖大剧院 金沙大道与怀柔巷交叉口",
-    "price": "50.0元起"
-  },
-  {
     "id": "c009eaaab0ed630ee6a1",
     "city": "hangzhou",
     "title": "长秋三重奏-光影与探戈的一夜",
@@ -763,21 +748,6 @@
     "end": "2026-12-31T23:59:00",
     "location": "杭州 西湖区 卢米埃影城演出厅 余杭塘路1001号花蒋天街商业中心A-6F-Z01、A-7F-Z01",
     "price": "58.0元起"
-  },
-  {
-    "id": "14872c910b8302b06067",
-    "city": "hangzhou",
-    "title": "HI LIVE | HIFI女王孙露出道20周年·漂洋过海来看你 演唱会-杭州站",
-    "category": "演出",
-    "url": "https://www.douban.com/event/38149467/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-music",
-    "discoveredAt": "2026-12-23",
-    "lastSeenAt": "2026-12-24",
-    "start": "2026-12-25T19:30:00",
-    "end": "2026-12-25T21:00:00",
-    "location": "杭州 钱塘区 金沙湖大剧院 金沙大道与怀柔巷交叉口",
-    "price": "99.0元起"
   },
   {
     "id": "4c1389cdbaae6f2f7f1a",
@@ -810,21 +780,6 @@
     "price": "9.90元起"
   },
   {
-    "id": "99c869f07cb8172dc758",
-    "city": "hangzhou",
-    "title": "2026「良辰·烟火知音 」国风女声杭州音乐会(阵容：浅影阿/叶炫清/平生不晚等)",
-    "category": "演出",
-    "url": "https://www.douban.com/event/38138125/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-music",
-    "discoveredAt": "2026-12-22",
-    "lastSeenAt": "2026-12-25",
-    "start": "2026-12-25T18:00:00",
-    "end": "2026-12-25T21:00:00",
-    "location": "杭州 西湖区 浙江省人民大会堂 省府路9号",
-    "price": "188.0元起"
-  },
-  {
     "id": "018cb423587fd617903d",
     "city": "hangzhou",
     "title": "[杭州]【圣诞特辑】《你好，劳伦斯先生》坂本龙一经典名曲钢琴音乐会",
@@ -837,66 +792,6 @@
     "start": "2026-12-24T19:30:00",
     "end": "2027-02-11T16:00:00",
     "location": "杭州 拱墅区 浙江省文化馆小剧场 武林路77号",
-    "price": "100.0元起"
-  },
-  {
-    "id": "450aa46a2a6d8c7b7f2b",
-    "city": "hangzhou",
-    "title": "《圣诞快乐劳伦斯先生》｜坂本龙一经典作品音乐会-杭州站",
-    "category": "演出",
-    "url": "https://www.douban.com/event/38170579/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-music",
-    "discoveredAt": "2026-12-22",
-    "lastSeenAt": "2026-12-24",
-    "start": "2026-12-25T19:30:00",
-    "end": "2026-12-25T20:30:00",
-    "location": "杭州 西湖区 浙江音乐厅 北山街道曙光路31号(近黄龙体育中心)",
-    "price": "120.0元起"
-  },
-  {
-    "id": "583739cee441f17f884c",
-    "city": "hangzhou",
-    "title": "吕鑫×西子室内乐团新年音乐会",
-    "category": "演出",
-    "url": "https://www.douban.com/event/38188559/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-music",
-    "discoveredAt": "2026-12-22",
-    "lastSeenAt": "2026-12-24",
-    "start": "2026-12-25T19:30:00",
-    "end": "2026-12-25T21:00:00",
-    "location": "杭州 上城区 文小艺西子音乐厅 同协路1279号西子智慧产业园3幢3层",
-    "price": "179.0元起"
-  },
-  {
-    "id": "fa8a27d269663e4743e2",
-    "city": "hangzhou",
-    "title": "杭州大剧院管风琴系列VOL.65 知识音乐会 《音乐与天文学——宇宙的和谐》",
-    "category": "演出",
-    "url": "https://www.douban.com/event/37989783/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-music",
-    "discoveredAt": "2026-12-22",
-    "lastSeenAt": "2026-12-22",
-    "start": "2026-12-25T19:30:00",
-    "end": "2026-12-25T20:00:00",
-    "location": "杭州 上城区 杭州大剧院 钱江新城新业路39号",
-    "price": "100.0元起"
-  },
-  {
-    "id": "e41ded81c33a0d40881f",
-    "city": "hangzhou",
-    "title": "杭州大剧院管风琴系列VOL.64知识音乐会《音乐与情绪社会一众声回响》",
-    "category": "演出",
-    "url": "https://www.douban.com/event/38042102/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-music",
-    "discoveredAt": "2026-12-21",
-    "lastSeenAt": "2026-12-25",
-    "start": "2026-11-20T19:30:00",
-    "end": "2026-12-25T20:00:00",
-    "location": "杭州 上城区 杭州大剧院 钱江新城新业路39号",
     "price": "100.0元起"
   }
 ]
