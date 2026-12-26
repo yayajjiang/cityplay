@@ -135,18 +135,18 @@
     "price": "100.00元起"
   },
   {
-    "id": "ee7a11b35ae0596ae3f8",
+    "id": "5a942eb10a8b12de420f",
     "city": "beijing",
-    "title": "电影《林冲：风雪山神庙》北京首映礼【贤Movie618期】",
+    "title": "招募｜电视剧《美顺与长生》鲁豫观影团北京观剧+映后主创对谈",
     "category": "影视",
-    "url": "https://www.douban.com/event/38247144/",
+    "url": "https://www.douban.com/event/38248574/",
     "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/beijing/events/week-all",
+    "sourceUrl": "https://www.douban.com/location/beijing/events/week-film",
     "discoveredAt": "2026-12-24",
     "lastSeenAt": "2026-12-26",
-    "start": "2026-12-26T18:40:00",
-    "end": "2026-12-26T20:45:00",
-    "location": "北京 朝阳区 儒意影城（CBD万达广场IMAX店）",
+    "start": "2026-12-28T10:00:00",
+    "end": "2026-12-28T13:00:00",
+    "location": "北京 朝阳区 儒意影城(CBD万达广场店)",
     "price": "免费"
   },
   {
@@ -193,21 +193,6 @@
     "end": "2027-01-03T21:00:00",
     "location": "北京 朝阳区 喜番club脱口秀俱乐部 黄寺大街人定湖北巷11号天天巷上艺术街区",
     "price": "120.00元起"
-  },
-  {
-    "id": "5a942eb10a8b12de420f",
-    "city": "beijing",
-    "title": "招募｜电视剧《美顺与长生》鲁豫观影团北京观剧+映后主创对谈",
-    "category": "影视",
-    "url": "https://www.douban.com/event/38248574/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/beijing/events/week-film",
-    "discoveredAt": "2026-12-24",
-    "lastSeenAt": "2026-12-26",
-    "start": "2026-12-28T10:00:00",
-    "end": "2026-12-28T13:00:00",
-    "location": "北京 朝阳区 儒意影城(CBD万达广场店)",
-    "price": "免费"
   },
   {
     "id": "2df46cb3f2c833b4a6fb",
@@ -540,19 +525,19 @@
     "price": "10.0元起"
   },
   {
-    "id": "0d523bedb0017c7c2429",
+    "id": "c5e2e07f76b92d69ca94",
     "city": "beijing",
-    "title": "杜甫的官场与生计——《杜甫的历史图景：战乱》新书分享会",
+    "title": "【固定活动】27年1月份：钢琴小课+绘画小课+恋爱心理学社交下午茶。",
     "category": "其他",
-    "url": "https://www.douban.com/event/38242105/",
+    "url": "https://www.douban.com/event/38243659/",
     "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/beijing/events/week-all",
+    "sourceUrl": "https://www.douban.com/location/beijing/events/week-party",
     "discoveredAt": "2026-12-22",
     "lastSeenAt": "2026-12-26",
-    "start": "2026-12-26T19:00:00",
-    "end": "2026-12-26T21:00:00",
-    "location": "北京 方所(万达广场北京五棵松店)",
-    "price": "免费"
+    "start": "2026-12-20T15:00:00",
+    "end": "2027-01-28T22:00:00",
+    "location": "北京 东城区 天好咖啡（朝阳门佳龙酒店）朝阳门地铁站向西300米。",
+    "price": "49元(钢琴)起"
   },
   {
     "id": "7fbddd82c6e85a889a2a",
@@ -585,51 +570,6 @@
     "price": "158.00元"
   },
   {
-    "id": "c5e2e07f76b92d69ca94",
-    "city": "beijing",
-    "title": "【固定活动】27年1月份：钢琴小课+绘画小课+恋爱心理学社交下午茶。",
-    "category": "其他",
-    "url": "https://www.douban.com/event/38243659/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/beijing/events/week-party",
-    "discoveredAt": "2026-12-22",
-    "lastSeenAt": "2026-12-26",
-    "start": "2026-12-20T15:00:00",
-    "end": "2027-01-28T22:00:00",
-    "location": "北京 东城区 天好咖啡（朝阳门佳龙酒店）朝阳门地铁站向西300米。",
-    "price": "49元(钢琴)起"
-  },
-  {
-    "id": "12e85622916cf02faebf",
-    "city": "beijing",
-    "title": "「再回首2.0」 一人一首成名曲-致敬经典老歌演唱会",
-    "category": "演出",
-    "url": "https://www.douban.com/event/37688757/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/beijing/events/week-music",
-    "discoveredAt": "2026-12-21",
-    "lastSeenAt": "2026-12-26",
-    "start": "2026-12-26T19:30:00",
-    "end": "2026-12-26T21:00:00",
-    "location": "北京 海淀区 五棵松·爱乐汇艺术空间 复兴路69号五棵松万达广场6层爱乐汇艺术空间五棵松剧场",
-    "price": "100.00元起"
-  },
-  {
-    "id": "6d2b568ff72df20015f6",
-    "city": "beijing",
-    "title": "【恭王府精讲团】大咖讲解！恭王府里有乾坤，趣味文史讲解！",
-    "category": "展览",
-    "url": "https://www.douban.com/event/37867192/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/beijing/events/week-exhibition",
-    "discoveredAt": "2026-12-04",
-    "lastSeenAt": "2026-12-05",
-    "start": "2026-12-04T00:00:00",
-    "end": "2027-03-31T23:59:59",
-    "location": "北京 西城区 恭王府大戏楼 前海西街17号恭王府",
-    "price": "168.00元"
-  },
-  {
     "id": "ef8b7bfa2001243fb89b",
     "city": "beijing",
     "title": "周二，芳香手疗沙龙",
@@ -660,19 +600,19 @@
     "price": "180.00元起"
   },
   {
-    "id": "f58f1f147027c642d3da",
+    "id": "6d2b568ff72df20015f6",
     "city": "beijing",
-    "title": "乐滑之梦冰乐园（王府中環店）",
+    "title": "【恭王府精讲团】大咖讲解！恭王府里有乾坤，趣味文史讲解！",
     "category": "展览",
-    "url": "https://www.douban.com/event/38152235/",
+    "url": "https://www.douban.com/event/37867192/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/beijing/events/week-exhibition",
-    "discoveredAt": "2026-11-24",
-    "lastSeenAt": "2026-12-26",
-    "start": "2026-12-05T00:00:00",
-    "end": "2027-02-21T23:59:00",
-    "location": "北京 东城区 王府中環-乐滑之梦冰乐园 王府井大街269号王府中環西座“草堂”",
-    "price": "49.0元起"
+    "discoveredAt": "2026-12-04",
+    "lastSeenAt": "2026-12-05",
+    "start": "2026-12-04T00:00:00",
+    "end": "2027-03-31T23:59:59",
+    "location": "北京 西城区 恭王府大戏楼 前海西街17号恭王府",
+    "price": "168.00元"
   },
   {
     "id": "cba82dece392de86566b",
@@ -705,19 +645,19 @@
     "price": "180.00元起"
   },
   {
-    "id": "72a92324a8a23773a517",
+    "id": "f58f1f147027c642d3da",
     "city": "beijing",
-    "title": "11.15-12.27可能有展览|哪有边界？",
+    "title": "乐滑之梦冰乐园（王府中環店）",
     "category": "展览",
-    "url": "https://www.douban.com/event/38169918/",
+    "url": "https://www.douban.com/event/38152235/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/beijing/events/week-exhibition",
-    "discoveredAt": "2026-11-14",
+    "discoveredAt": "2026-11-24",
     "lastSeenAt": "2026-12-26",
-    "start": "2026-11-15T10:00:00",
-    "end": "2026-12-27T21:00:00",
-    "location": "北京 东城区 前炒面胡同49号可能有书",
-    "price": "免费"
+    "start": "2026-12-05T00:00:00",
+    "end": "2027-02-21T23:59:00",
+    "location": "北京 东城区 王府中環-乐滑之梦冰乐园 王府井大街269号王府中環西座“草堂”",
+    "price": "49.0元起"
   },
   {
     "id": "0d8f6ade33a9c245c72a",
@@ -750,18 +690,18 @@
     "price": "100.00元起"
   },
   {
-    "id": "141150f557ecb352b1f2",
+    "id": "72a92324a8a23773a517",
     "city": "beijing",
     "title": "11.15-12.27可能有展览|哪有边界？",
     "category": "展览",
-    "url": "https://www.douban.com/event/38169921/",
+    "url": "https://www.douban.com/event/38169918/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/beijing/events/week-exhibition",
     "discoveredAt": "2026-11-14",
-    "lastSeenAt": "2026-12-21",
+    "lastSeenAt": "2026-12-26",
     "start": "2026-11-15T10:00:00",
     "end": "2026-12-27T21:00:00",
-    "location": "北京 昌平区 小站公园STATIONPARK一层·可能有书-什么美术馆",
+    "location": "北京 东城区 前炒面胡同49号可能有书",
     "price": "免费"
   },
   {
@@ -795,19 +735,19 @@
     "price": "100.00元起"
   },
   {
-    "id": "63e73c63e617768214ab",
+    "id": "141150f557ecb352b1f2",
     "city": "beijing",
-    "title": "【三元牛奶工厂探秘】参观生产线、学习牛奶知识、解锁牛奶的秘密、收获丰厚伴手礼",
+    "title": "11.15-12.27可能有展览|哪有边界？",
     "category": "展览",
-    "url": "https://www.douban.com/event/37081903/",
+    "url": "https://www.douban.com/event/38169921/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/beijing/events/week-exhibition",
-    "discoveredAt": "2026-11-07",
-    "lastSeenAt": "2026-12-25",
-    "start": "2026-12-20T00:00:00",
-    "end": "2027-03-28T23:59:59",
-    "location": "北京 大兴区 三元牛奶工厂探秘研学 瀛昌路8号",
-    "price": "80.00元"
+    "discoveredAt": "2026-11-14",
+    "lastSeenAt": "2026-12-21",
+    "start": "2026-11-15T10:00:00",
+    "end": "2026-12-27T21:00:00",
+    "location": "北京 昌平区 小站公园STATIONPARK一层·可能有书-什么美术馆",
+    "price": "免费"
   },
   {
     "id": "d408af813a249f89eef8",
@@ -840,19 +780,19 @@
     "price": "180.0元起"
   },
   {
-    "id": "770867d714babebc27cd",
+    "id": "63e73c63e617768214ab",
     "city": "beijing",
-    "title": "莫奈100周年数字艺术纪念展",
+    "title": "【三元牛奶工厂探秘】参观生产线、学习牛奶知识、解锁牛奶的秘密、收获丰厚伴手礼",
     "category": "展览",
-    "url": "https://www.douban.com/event/38079395/",
+    "url": "https://www.douban.com/event/37081903/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/beijing/events/week-exhibition",
-    "discoveredAt": "2026-11-03",
-    "lastSeenAt": "2026-12-04",
-    "start": "2026-10-13T00:00:00",
-    "end": "2027-01-03T23:59:00",
-    "location": "北京 朝阳区 秋实国际科创馆 东坝乡东坝平房路20号院美捷PARK",
-    "price": "39.0元起"
+    "discoveredAt": "2026-11-07",
+    "lastSeenAt": "2026-12-25",
+    "start": "2026-12-20T00:00:00",
+    "end": "2027-03-28T23:59:59",
+    "location": "北京 大兴区 三元牛奶工厂探秘研学 瀛昌路8号",
+    "price": "80.00元"
   },
   {
     "id": "a058fd05c7c5c0bd884b",
@@ -883,6 +823,21 @@
     "end": "2027-01-03T16:30:00",
     "location": "北京 东城区 蜂巢剧场-东直门店 东直门外大街十字坡西里甲3号3楼(近东二环)",
     "price": "160.00元起"
+  },
+  {
+    "id": "770867d714babebc27cd",
+    "city": "beijing",
+    "title": "莫奈100周年数字艺术纪念展",
+    "category": "展览",
+    "url": "https://www.douban.com/event/38079395/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/beijing/events/week-exhibition",
+    "discoveredAt": "2026-11-03",
+    "lastSeenAt": "2026-12-04",
+    "start": "2026-10-13T00:00:00",
+    "end": "2027-01-03T23:59:00",
+    "location": "北京 朝阳区 秋实国际科创馆 东坝乡东坝平房路20号院美捷PARK",
+    "price": "39.0元起"
   },
   {
     "id": "c33dd1c472aec0139f68",

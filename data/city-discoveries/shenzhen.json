@@ -765,19 +765,19 @@
     "price": "39.0元(人均)"
   },
   {
-    "id": "e55693f2f61837cf3343",
+    "id": "df594be2321959129725",
     "city": "shenzhen",
-    "title": "演出预告 | 12/26 一抹月光",
+    "title": "【跨年狂欢】南山丨深圳必打卡丨青深音乐会丨流行/民谣/摇滚/R&B丨氛围感拉满丨E人合唱丨i人友好丨",
     "category": "演出",
-    "url": "https://www.douban.com/event/38193726/",
+    "url": "https://www.douban.com/event/37705788/",
     "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/shenzhen/events/week-music",
-    "discoveredAt": "2026-12-19",
+    "sourceUrl": "https://www.douban.com/location/shenzhen/events/week-all",
+    "discoveredAt": "2026-12-18",
     "lastSeenAt": "2026-12-26",
-    "start": "2026-12-26T21:30:00",
-    "end": "2026-12-26T23:30:00",
-    "location": "深圳 南山区 华侨城创意园E3栋101C ROOTS HOUSE",
-    "price": "160.00元(现场票)"
+    "start": "2026-12-26T17:00:00",
+    "end": "2026-12-31T23:50:00",
+    "location": "深圳 南山区 青深民谣现场 华生活馆2楼青深民谣现场",
+    "price": "89.00元起"
   },
   {
     "id": "50344729bf13877f3142",
@@ -825,19 +825,19 @@
     "price": "88.0元(人均)"
   },
   {
-    "id": "df594be2321959129725",
+    "id": "12dfdb34149d12fcf306",
     "city": "shenzhen",
-    "title": "【跨年狂欢】南山丨深圳必打卡丨青深音乐会丨流行/民谣/摇滚/R&B丨氛围感拉满丨E人合唱丨i人友好丨",
+    "title": "【双人特惠】福田COCOPark脱口秀丨大咖不定时空降丨笑点密集炸裂丨幽默油条×购物公园站",
     "category": "演出",
-    "url": "https://www.douban.com/event/37705788/",
+    "url": "https://www.douban.com/event/36606962/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/shenzhen/events/week-all",
     "discoveredAt": "2026-12-18",
     "lastSeenAt": "2026-12-26",
-    "start": "2026-12-26T17:00:00",
-    "end": "2026-12-31T23:50:00",
-    "location": "深圳 南山区 青深民谣现场 华生活馆2楼青深民谣现场",
-    "price": "89.00元起"
+    "start": "2026-12-26T15:00:00",
+    "end": "2027-01-31T22:30:00",
+    "location": "深圳 南山区 幽默油条喜剧 福华三路268号星河COCOPark三层星河寰宇影城VIP厅",
+    "price": "99.00元"
   },
   {
     "id": "067eab958499c2033507",
@@ -883,20 +883,5 @@
     "end": "2027-01-17T22:00:00",
     "location": "深圳 南山区 海上世界明华轮-《交易人生》沉浸剧场 太子路32号海上世界明华轮",
     "price": "580.0元起"
-  },
-  {
-    "id": "12dfdb34149d12fcf306",
-    "city": "shenzhen",
-    "title": "【双人特惠】福田COCOPark脱口秀丨大咖不定时空降丨笑点密集炸裂丨幽默油条×购物公园站",
-    "category": "演出",
-    "url": "https://www.douban.com/event/36606962/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/shenzhen/events/week-all",
-    "discoveredAt": "2026-12-18",
-    "lastSeenAt": "2026-12-26",
-    "start": "2026-12-26T15:00:00",
-    "end": "2027-01-31T22:30:00",
-    "location": "深圳 南山区 幽默油条喜剧 福华三路268号星河COCOPark三层星河寰宇影城VIP厅",
-    "price": "99.00元"
   }
 ]
