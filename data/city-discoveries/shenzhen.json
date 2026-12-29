@@ -683,8 +683,8 @@
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/shenzhen/events/week-music",
     "discoveredAt": "2026-12-22",
-    "lastSeenAt": "2026-12-26",
-    "start": "2026-12-26T17:00:00",
+    "lastSeenAt": "2026-12-29",
+    "start": "2027-01-02T17:00:00",
     "end": "2027-03-20T18:00:00",
     "location": "深圳 罗湖区 华禧文化艺术中心 黄贝岭街怡景路2008号德必深广电数创公园B区一楼华禧艺术文化中心",
     "price": "48.0元起"
@@ -743,9 +743,9 @@
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/shenzhen/events/week-all",
     "discoveredAt": "2026-12-21",
-    "lastSeenAt": "2026-12-23",
-    "start": "2026-12-23T20:00:00",
-    "end": "2026-12-31T23:59:00",
+    "lastSeenAt": "2026-12-29",
+    "start": "2026-12-29T20:00:00",
+    "end": "2027-01-17T21:00:00",
     "location": "深圳 福田区 幽默油条喜剧 莲花街道福中社区福中一路2014号深圳书城中心城S215(二楼面点王隔壁)霸王茶姬楼上",
     "price": "38.00元起"
   },

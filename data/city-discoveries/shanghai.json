@@ -1,18 +1,18 @@
 [
   {
-    "id": "23d23cbac32eb3a8b062",
+    "id": "6f388c30348a1d326a71",
     "city": "shanghai",
-    "title": "2027上海新年音乐会",
+    "title": "维也纳圆舞曲乐团上海新年音乐会",
     "category": "演出",
-    "url": "https://www.douban.com/event/38144517/",
+    "url": "https://www.douban.com/event/37897395/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/shanghai/events/week-music",
-    "discoveredAt": "2026-12-28",
+    "discoveredAt": "2026-12-29",
     "lastSeenAt": "2026-12-29",
-    "start": "2026-12-31T19:30:00",
-    "end": "2026-12-31T21:30:00",
-    "location": "上海 嘉定区 上海保利大剧院 嘉定新城白银路159号",
-    "price": "180.0元起"
+    "start": "2026-12-30T19:30:00",
+    "end": "2026-12-30T20:30:00",
+    "location": "上海 徐汇区 贺绿汀音乐厅 湖南路街道汾阳路20号上海音乐学院内(近复兴中路)",
+    "price": "100.0元起"
   },
   {
     "id": "69f3ec3df3a6da50dbb0",
@@ -75,19 +75,19 @@
     "price": "79.0元(人均)"
   },
   {
-    "id": "a25ce6db24dcf3efc120",
+    "id": "23d23cbac32eb3a8b062",
     "city": "shanghai",
-    "title": "&lt;跨年特别版&gt;《漂洋过海来看你》经典金曲演唱会·一人一首成名曲",
+    "title": "2027上海新年音乐会",
     "category": "演出",
-    "url": "https://www.douban.com/event/38178466/",
+    "url": "https://www.douban.com/event/38144517/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/shanghai/events/week-music",
     "discoveredAt": "2026-12-28",
     "lastSeenAt": "2026-12-29",
     "start": "2026-12-31T19:30:00",
     "end": "2026-12-31T21:30:00",
-    "location": "上海 松江区 上海保利云间剧院 人民南路6弄69号-1,地铁9号线醉白池2号出口",
-    "price": "58.0元起"
+    "location": "上海 嘉定区 上海保利大剧院 嘉定新城白银路159号",
+    "price": "180.0元起"
   },
   {
     "id": "1491f92261735a4956bd",
@@ -150,19 +150,19 @@
     "price": "免费"
   },
   {
-    "id": "dcb054c12397c8bdba41",
+    "id": "a25ce6db24dcf3efc120",
     "city": "shanghai",
-    "title": "《乘歌赴约，翼启新岁》 ——2027上海保利大剧院童声合唱团新年音乐会",
+    "title": "&lt;跨年特别版&gt;《漂洋过海来看你》经典金曲演唱会·一人一首成名曲",
     "category": "演出",
-    "url": "https://www.douban.com/event/38208782/",
+    "url": "https://www.douban.com/event/38178466/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/shanghai/events/week-music",
-    "discoveredAt": "2026-12-27",
+    "discoveredAt": "2026-12-28",
     "lastSeenAt": "2026-12-29",
-    "start": "2027-01-03T19:30:00",
-    "end": "2027-01-03T21:30:00",
-    "location": "上海 嘉定区 上海保利大剧院 嘉定新城白银路159号",
-    "price": "100.0元"
+    "start": "2026-12-31T19:30:00",
+    "end": "2026-12-31T21:30:00",
+    "location": "上海 松江区 上海保利云间剧院 人民南路6弄69号-1,地铁9号线醉白池2号出口",
+    "price": "58.0元起"
   },
   {
     "id": "649e4d555011d2705adb",
@@ -225,19 +225,19 @@
     "price": "200元(公益向收费)"
   },
   {
-    "id": "28e2c8709334313fac5c",
+    "id": "dcb054c12397c8bdba41",
     "city": "shanghai",
-    "title": "闪耀2027——上海音乐厅新年音乐会：维也纳约翰施特劳斯管弦乐团®",
+    "title": "《乘歌赴约，翼启新岁》 ——2027上海保利大剧院童声合唱团新年音乐会",
     "category": "演出",
-    "url": "https://www.douban.com/event/38075184/",
+    "url": "https://www.douban.com/event/38208782/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/shanghai/events/week-music",
     "discoveredAt": "2026-12-27",
     "lastSeenAt": "2026-12-29",
-    "start": "2026-12-31T19:00:00",
-    "end": "2026-12-31T23:30:00",
-    "location": "上海 黄浦区 凯迪拉克-上海音乐厅 延安东路523号(近西藏南路)",
-    "price": "180.0元起"
+    "start": "2027-01-03T19:30:00",
+    "end": "2027-01-03T21:30:00",
+    "location": "上海 嘉定区 上海保利大剧院 嘉定新城白银路159号",
+    "price": "100.0元"
   },
   {
     "id": "150e1d0b8afde34117e6",
@@ -285,18 +285,18 @@
     "price": "79.00元起"
   },
   {
-    "id": "dd2ac26e91a38743e8a1",
+    "id": "28e2c8709334313fac5c",
     "city": "shanghai",
-    "title": "赵照·“不插电”2026全国巡演【上海特别专场】（免费往返接驳车）",
+    "title": "闪耀2027——上海音乐厅新年音乐会：维也纳约翰施特劳斯管弦乐团®",
     "category": "演出",
-    "url": "https://www.douban.com/event/37879365/",
+    "url": "https://www.douban.com/event/38075184/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/shanghai/events/week-music",
-    "discoveredAt": "2026-12-26",
-    "lastSeenAt": "2026-12-28",
-    "start": "2026-12-31T23:58:00",
-    "end": "2026-12-31T23:59:00",
-    "location": "上海 奉贤区 九棵树（上海）未来艺术中心 树桓路99号",
+    "discoveredAt": "2026-12-27",
+    "lastSeenAt": "2026-12-29",
+    "start": "2026-12-31T19:00:00",
+    "end": "2026-12-31T23:30:00",
+    "location": "上海 黄浦区 凯迪拉克-上海音乐厅 延安东路523号(近西藏南路)",
     "price": "180.0元起"
   },
   {
@@ -330,18 +330,18 @@
     "price": "免费"
   },
   {
-    "id": "4fa59955e46f52a6413b",
+    "id": "dd2ac26e91a38743e8a1",
     "city": "shanghai",
-    "title": "意大利安东尼亚诺小合唱团2027新年音乐会",
+    "title": "赵照·“不插电”2026全国巡演【上海特别专场】（免费往返接驳车）",
     "category": "演出",
-    "url": "https://www.douban.com/event/38151178/",
+    "url": "https://www.douban.com/event/37879365/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/shanghai/events/week-music",
-    "discoveredAt": "2026-12-25",
-    "lastSeenAt": "2026-12-29",
-    "start": "2026-12-31T19:30:00",
-    "end": "2027-01-03T15:00:00",
-    "location": "上海 徐汇区 上音歌剧院 汾阳路6号",
+    "discoveredAt": "2026-12-26",
+    "lastSeenAt": "2026-12-28",
+    "start": "2026-12-31T23:58:00",
+    "end": "2026-12-31T23:59:00",
+    "location": "上海 奉贤区 九棵树（上海）未来艺术中心 树桓路99号",
     "price": "180.0元起"
   },
   {
@@ -375,19 +375,19 @@
     "price": "免费"
   },
   {
-    "id": "b1f9e79167b5df853dcf",
+    "id": "4fa59955e46f52a6413b",
     "city": "shanghai",
-    "title": "「一人一首成名曲」跨年夜专场丨超燃回忆杀丨带爸妈听老歌丨80年代沉浸式音乐现场丨怀旧金曲丨致敬经典丨喜玛拉雅 超沉浸爆款演唱会《时光唱片》",
+    "title": "意大利安东尼亚诺小合唱团2027新年音乐会",
     "category": "演出",
-    "url": "https://www.douban.com/event/38007180/",
+    "url": "https://www.douban.com/event/38151178/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/shanghai/events/week-music",
-    "discoveredAt": "2026-12-24",
+    "discoveredAt": "2026-12-25",
     "lastSeenAt": "2026-12-29",
-    "start": "2026-12-31T23:00:00",
-    "end": "2026-12-31T23:59:00",
-    "location": "上海 浦东新区 松浦空间 花木街道芳甸路1188弄1号喜玛拉雅中心·中区3楼(近大观舞台)",
-    "price": "99.0元起"
+    "start": "2026-12-31T19:30:00",
+    "end": "2027-01-03T15:00:00",
+    "location": "上海 徐汇区 上音歌剧院 汾阳路6号",
+    "price": "180.0元起"
   },
   {
     "id": "321cde26278bfafa2b0f",
@@ -420,19 +420,19 @@
     "price": "79.0元(人均)"
   },
   {
-    "id": "e616b0772f2c78a06f05",
+    "id": "b1f9e79167b5df853dcf",
     "city": "shanghai",
-    "title": "【新年5折】“似水·芳华”纪念梅艳芳&张国荣23周年金曲演唱会",
+    "title": "「一人一首成名曲」跨年夜专场丨超燃回忆杀丨带爸妈听老歌丨80年代沉浸式音乐现场丨怀旧金曲丨致敬经典丨喜玛拉雅 超沉浸爆款演唱会《时光唱片》",
     "category": "演出",
-    "url": "https://www.douban.com/event/38095558/",
+    "url": "https://www.douban.com/event/38007180/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/shanghai/events/week-music",
-    "discoveredAt": "2026-12-23",
+    "discoveredAt": "2026-12-24",
     "lastSeenAt": "2026-12-29",
-    "start": "2026-12-30T19:30:00",
-    "end": "2026-12-30T21:00:00",
-    "location": "上海 静安区 久事·上海商城剧院 南京西路1376号4楼",
-    "price": "80.0元起"
+    "start": "2026-12-31T23:00:00",
+    "end": "2026-12-31T23:59:00",
+    "location": "上海 浦东新区 松浦空间 花木街道芳甸路1188弄1号喜玛拉雅中心·中区3楼(近大观舞台)",
+    "price": "99.0元起"
   },
   {
     "id": "d9f531adf1cb400899cf",
@@ -448,6 +448,51 @@
     "end": "2027-01-10T16:30:00",
     "location": "上海 黄浦区 惊悚鬼混沉浸式笑场《开关SWITCH》 西藏南路1号上海大世界2楼·B厅",
     "price": "98.00元起"
+  },
+  {
+    "id": "6c12118fa4826d05301d",
+    "city": "shanghai",
+    "title": "场次1《活久久》「爱久一点 再久一点」观影｜奇妙观影团·上海站",
+    "category": "其他",
+    "url": "https://www.douban.com/event/38247711/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/shanghai/events/week-all",
+    "discoveredAt": "2026-12-24",
+    "lastSeenAt": "2026-12-29",
+    "start": "2026-12-31T19:30:00",
+    "end": "2026-12-31T21:10:00",
+    "location": "上海 虹口区 金逸影城(上海龙之梦IMAX店)",
+    "price": "免费"
+  },
+  {
+    "id": "e616b0772f2c78a06f05",
+    "city": "shanghai",
+    "title": "【新年5折】“似水·芳华”纪念梅艳芳&张国荣23周年金曲演唱会",
+    "category": "演出",
+    "url": "https://www.douban.com/event/38095558/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/shanghai/events/week-music",
+    "discoveredAt": "2026-12-23",
+    "lastSeenAt": "2026-12-29",
+    "start": "2026-12-30T19:30:00",
+    "end": "2026-12-30T21:00:00",
+    "location": "上海 静安区 久事·上海商城剧院 南京西路1376号4楼",
+    "price": "80.0元起"
+  },
+  {
+    "id": "41e96edfa2f2e1dc5357",
+    "city": "shanghai",
+    "title": "Fotografiska展览通票 | 周三爵士之夜",
+    "category": "展览",
+    "url": "https://www.douban.com/event/36976894/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/shanghai/events/week-all",
+    "discoveredAt": "2026-09-23",
+    "lastSeenAt": "2026-12-29",
+    "start": "2026-12-30T10:30:00",
+    "end": "2026-12-30T23:00:00",
+    "location": "上海 静安区 Fotografiska影像艺术中心单日通票 光复路127号",
+    "price": "120.00元"
   },
   {
     "id": "9fc5c7f113961e331760",
@@ -470,51 +515,6 @@
     "title": "奇妙嘿夜“爱乐之城”“自由探戈”世界影视作品曲目LALALAND钢琴&小提琴&大提琴演奏",
     "category": "演出",
     "url": "https://www.douban.com/event/38192194/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/shanghai/events/week-music",
-    "discoveredAt": "2026-12-23",
-    "lastSeenAt": "2026-12-25",
-    "start": "2026-12-25T19:00:00",
-    "end": "2027-01-30T21:30:00",
-    "location": "上海 黄浦区 【奇妙嘿夜】-精品烛光音乐会 南苏州路1247号八号桥艺术中心3楼",
-    "price": "198.0元起"
-  },
-  {
-    "id": "41e96edfa2f2e1dc5357",
-    "city": "shanghai",
-    "title": "Fotografiska展览通票 | 周三爵士之夜",
-    "category": "展览",
-    "url": "https://www.douban.com/event/36976894/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/shanghai/events/week-all",
-    "discoveredAt": "2026-09-23",
-    "lastSeenAt": "2026-12-29",
-    "start": "2026-12-30T10:30:00",
-    "end": "2026-12-30T23:00:00",
-    "location": "上海 静安区 Fotografiska影像艺术中心单日通票 光复路127号",
-    "price": "120.00元"
-  },
-  {
-    "id": "6c12118fa4826d05301d",
-    "city": "shanghai",
-    "title": "场次1《活久久》「爱久一点 再久一点」观影｜奇妙观影团·上海站",
-    "category": "其他",
-    "url": "https://www.douban.com/event/38247711/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/shanghai/events/week-all",
-    "discoveredAt": "2026-12-24",
-    "lastSeenAt": "2026-12-29",
-    "start": "2026-12-31T19:30:00",
-    "end": "2026-12-31T21:10:00",
-    "location": "上海 虹口区 金逸影城(上海龙之梦IMAX店)",
-    "price": "免费"
-  },
-  {
-    "id": "fe64b86969dc9a1966b8",
-    "city": "shanghai",
-    "title": "奇妙嘿夜烛光音乐会“海上钢琴师”&“汉斯季默”曲目钢琴&小提琴&大提琴三重奏百年历史建筑主题",
-    "category": "演出",
-    "url": "https://www.douban.com/event/38192163/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/shanghai/events/week-music",
     "discoveredAt": "2026-12-23",
@@ -555,19 +555,19 @@
     "price": "免费"
   },
   {
-    "id": "dc3f0c164c1453ef8000",
+    "id": "fe64b86969dc9a1966b8",
     "city": "shanghai",
-    "title": "「71特别秀」沪语/普通话脱口秀•SpicyComedy",
+    "title": "奇妙嘿夜烛光音乐会“海上钢琴师”&“汉斯季默”曲目钢琴&小提琴&大提琴三重奏百年历史建筑主题",
     "category": "演出",
-    "url": "https://www.douban.com/event/37756152/",
+    "url": "https://www.douban.com/event/38192163/",
     "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/shanghai/events/week-all",
-    "discoveredAt": "2026-12-22",
-    "lastSeenAt": "2026-12-29",
-    "start": "2026-12-31T20:10:00",
-    "end": "2027-01-16T20:50:00",
-    "location": "上海 虹口区 SpicyComedy-滨港商业中心店 四川北路939号滨港商业中心5层1508单元",
-    "price": "228.0元起"
+    "sourceUrl": "https://www.douban.com/location/shanghai/events/week-music",
+    "discoveredAt": "2026-12-23",
+    "lastSeenAt": "2026-12-25",
+    "start": "2026-12-25T19:00:00",
+    "end": "2027-01-30T21:30:00",
+    "location": "上海 黄浦区 【奇妙嘿夜】-精品烛光音乐会 南苏州路1247号八号桥艺术中心3楼",
+    "price": "198.0元起"
   },
   {
     "id": "9abee8e140748c304854",
@@ -600,19 +600,19 @@
     "price": "299.00元起"
   },
   {
-    "id": "9808b773841c6517a62c",
+    "id": "dc3f0c164c1453ef8000",
     "city": "shanghai",
-    "title": "Norah/71/油百万领衔 普通话/沪语/英文脱口秀 by SpicyComedy",
+    "title": "「71特别秀」沪语/普通话脱口秀•SpicyComedy",
     "category": "演出",
-    "url": "https://www.douban.com/event/36977803/",
+    "url": "https://www.douban.com/event/37756152/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/shanghai/events/week-all",
     "discoveredAt": "2026-12-22",
     "lastSeenAt": "2026-12-29",
-    "start": "2026-12-29T19:30:00",
-    "end": "2027-02-13T18:00:00",
-    "location": "上海 黄浦区 SpicyComedy-新天地时尚一期店 兴业路123弄6-7号3层南里食集北区14号",
-    "price": "120.0元起"
+    "start": "2026-12-31T20:10:00",
+    "end": "2027-01-16T20:50:00",
+    "location": "上海 虹口区 SpicyComedy-滨港商业中心店 四川北路939号滨港商业中心5层1508单元",
+    "price": "228.0元起"
   },
   {
     "id": "06a3f7c8cf2955de3e66",
@@ -645,19 +645,19 @@
     "price": "79.0元(人均)"
   },
   {
-    "id": "145144522772d2f6207e",
+    "id": "9808b773841c6517a62c",
     "city": "shanghai",
-    "title": "【新年5折】“海阔天空”纪念Beyond黄家驹33周年金曲演唱会",
+    "title": "Norah/71/油百万领衔 普通话/沪语/英文脱口秀 by SpicyComedy",
     "category": "演出",
-    "url": "https://www.douban.com/event/38095841/",
+    "url": "https://www.douban.com/event/36977803/",
     "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/shanghai/events/week-music",
+    "sourceUrl": "https://www.douban.com/location/shanghai/events/week-all",
     "discoveredAt": "2026-12-22",
     "lastSeenAt": "2026-12-29",
     "start": "2026-12-29T19:30:00",
-    "end": "2026-12-29T21:00:00",
-    "location": "上海 静安区 久事·上海商城剧院 南京西路1376号4楼",
-    "price": "80.0元起"
+    "end": "2027-02-13T18:00:00",
+    "location": "上海 黄浦区 SpicyComedy-新天地时尚一期店 兴业路123弄6-7号3层南里食集北区14号",
+    "price": "120.0元起"
   },
   {
     "id": "2c5f8ceb11e59cd76ab2",
@@ -688,6 +688,21 @@
     "end": "2027-02-24T20:30:00",
     "location": "上海 浦东新区 汤臣商务中心大厦A栋",
     "price": "50元(首次参加)"
+  },
+  {
+    "id": "145144522772d2f6207e",
+    "city": "shanghai",
+    "title": "【新年5折】“海阔天空”纪念Beyond黄家驹33周年金曲演唱会",
+    "category": "演出",
+    "url": "https://www.douban.com/event/38095841/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/shanghai/events/week-music",
+    "discoveredAt": "2026-12-22",
+    "lastSeenAt": "2026-12-29",
+    "start": "2026-12-29T19:30:00",
+    "end": "2026-12-29T21:00:00",
+    "location": "上海 静安区 久事·上海商城剧院 南京西路1376号4楼",
+    "price": "80.0元起"
   },
   {
     "id": "0381b2648f1fd92261ff",
