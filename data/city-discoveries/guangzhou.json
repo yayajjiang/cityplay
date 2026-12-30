@@ -1,5 +1,20 @@
 [
   {
+    "id": "1cbca857dda2512df07c",
+    "city": "guangzhou",
+    "title": "“经典维也纳 奥地利回响” 维也纳古典七重奏室内乐与欧文•奥特纳合唱新年音乐会",
+    "category": "演出",
+    "url": "https://www.douban.com/event/38198779/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-music",
+    "discoveredAt": "2026-12-30",
+    "lastSeenAt": "2026-12-30",
+    "start": "2026-12-31T20:00:00",
+    "end": "2026-12-31T21:00:00",
+    "location": "广州 越秀区 星海音乐厅 晴波路33号",
+    "price": "180.0元起"
+  },
+  {
     "id": "b1a3ae560294fb78b8a3",
     "city": "guangzhou",
     "title": "幻旅之门·XR大空间（珠影星寰国际影城店）",
@@ -15,19 +30,19 @@
     "price": "68.0元起"
   },
   {
-    "id": "49172bcf9c062bdf3c7e",
+    "id": "25747bffa619e1f8641a",
     "city": "guangzhou",
-    "title": "广州·维也纳皇家交响乐团2027新年音乐会-广州站",
-    "category": "演出",
-    "url": "https://www.douban.com/event/37992826/",
+    "title": "匹克球私塾：带你走进匹克球",
+    "category": "运动",
+    "url": "https://www.douban.com/event/38255214/",
     "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-music",
-    "discoveredAt": "2026-12-30",
+    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-sports",
+    "discoveredAt": "2026-12-29",
     "lastSeenAt": "2026-12-30",
-    "start": "2026-12-30T19:30:00",
-    "end": "2026-12-30T21:30:00",
-    "location": "广州 越秀区 蓓蕾剧院 人民北路875号",
-    "price": "98.0元起"
+    "start": "2026-12-31T11:00:00",
+    "end": "2027-01-01T12:00:00",
+    "location": "广州 海珠区 琶洲 六元素体验天地负一楼匹酷匹克球",
+    "price": "免费"
   },
   {
     "id": "3cc7c515e74b5e48664c",
@@ -60,21 +75,6 @@
     "price": "免费"
   },
   {
-    "id": "618d96df42e7c7935e5f",
-    "city": "guangzhou",
-    "title": "冬日羽毛球活动，按水平分组，新手友好",
-    "category": "运动",
-    "url": "https://www.douban.com/event/38159542/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-sports",
-    "discoveredAt": "2026-11-10",
-    "lastSeenAt": "2026-12-30",
-    "start": "2026-11-15T15:00:00",
-    "end": "2027-01-31T18:00:00",
-    "location": "广州 天河区 MVP篮球馆羽毛球馆(三溪店)",
-    "price": "58.5元(全包)"
-  },
-  {
     "id": "f4f941fa4b6cdf72eb70",
     "city": "guangzhou",
     "title": "儿童魔术剧《魔法笑园》亲子互动魔术｜爆笑魔法家庭喜剧｜野生神奇剧场【魔法笑园】出品",
@@ -90,19 +90,34 @@
     "price": "89.00元"
   },
   {
-    "id": "25747bffa619e1f8641a",
+    "id": "327da48fcda046f708f0",
     "city": "guangzhou",
-    "title": "匹克球私塾：带你走进匹克球",
+    "title": "玩聚时光 第一期 英语角",
     "category": "其他",
-    "url": "https://www.douban.com/event/38255214/",
+    "url": "https://www.douban.com/event/38256911/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-all",
-    "discoveredAt": "2026-12-29",
+    "discoveredAt": "2026-12-30",
     "lastSeenAt": "2026-12-30",
-    "start": "2026-12-31T11:00:00",
-    "end": "2027-01-01T12:00:00",
-    "location": "广州 海珠区 琶洲 六元素体验天地负一楼匹酷匹克球",
+    "start": "2026-12-31T16:00:00",
+    "end": "2027-01-07T18:00:00",
+    "location": "广州 海珠区 六元素体验天地负一楼匹酷匹克球",
     "price": "免费"
+  },
+  {
+    "id": "49172bcf9c062bdf3c7e",
+    "city": "guangzhou",
+    "title": "广州·维也纳皇家交响乐团2027新年音乐会-广州站",
+    "category": "演出",
+    "url": "https://www.douban.com/event/37992826/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-music",
+    "discoveredAt": "2026-12-30",
+    "lastSeenAt": "2026-12-30",
+    "start": "2026-12-30T19:30:00",
+    "end": "2026-12-30T21:30:00",
+    "location": "广州 越秀区 蓓蕾剧院 人民北路875号",
+    "price": "98.0元起"
   },
   {
     "id": "b46b9044b9578a5bc37c",
@@ -120,19 +135,19 @@
     "price": "49.0元起"
   },
   {
-    "id": "e512e0fb2fce37d5fedb",
+    "id": "618d96df42e7c7935e5f",
     "city": "guangzhou",
-    "title": "郭静「刚刚好的自己」巡回演唱会-广州站",
-    "category": "演出",
-    "url": "https://www.douban.com/event/38171982/",
+    "title": "冬日羽毛球活动，按水平分组，新手友好",
+    "category": "运动",
+    "url": "https://www.douban.com/event/38159542/",
     "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-music",
-    "discoveredAt": "2026-12-30",
+    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-sports",
+    "discoveredAt": "2026-11-10",
     "lastSeenAt": "2026-12-30",
-    "start": "2027-01-02T19:00:00",
-    "end": "2027-01-02T22:00:00",
-    "location": "广州 番禺区 广州亚运城综合体育馆 石楼镇兴亚大道33号,地铁4号线海傍站",
-    "price": "380.0元起"
+    "start": "2026-11-15T15:00:00",
+    "end": "2027-01-31T18:00:00",
+    "location": "广州 天河区 MVP篮球馆羽毛球馆(三溪店)",
+    "price": "58.5元(全包)"
   },
   {
     "id": "b29c640aaddb2287ddf0",
@@ -150,34 +165,34 @@
     "price": "88元(单人单期)"
   },
   {
-    "id": "1ae6324c8fb9d3e39256",
-    "city": "guangzhou",
-    "title": "【羽毛球联谊运动趴】“羽”你相约，和志趣相投的朋友度过有趣的周末",
-    "category": "运动",
-    "url": "https://www.douban.com/event/38106413/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-party",
-    "discoveredAt": "2026-10-15",
-    "lastSeenAt": "2026-10-27",
-    "start": "2026-10-17T15:00:00",
-    "end": "2027-01-03T18:00:00",
-    "location": "广州 东圃地铁站",
-    "price": "48元(早鸟价)"
-  },
-  {
     "id": "21d7e128e931932f45ac",
     "city": "guangzhou",
     "title": "广州元旦摇摆舞活动",
     "category": "其他",
     "url": "https://www.douban.com/event/38255413/",
     "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-party",
+    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-all",
     "discoveredAt": "2026-12-29",
     "lastSeenAt": "2026-12-30",
     "start": "2027-01-01T16:00:00",
     "end": "2027-01-01T18:00:00",
     "location": "广州 天河区 天河领展广场L1东广场",
     "price": "免费"
+  },
+  {
+    "id": "e512e0fb2fce37d5fedb",
+    "city": "guangzhou",
+    "title": "郭静「刚刚好的自己」巡回演唱会-广州站",
+    "category": "演出",
+    "url": "https://www.douban.com/event/38171982/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-music",
+    "discoveredAt": "2026-12-30",
+    "lastSeenAt": "2026-12-30",
+    "start": "2027-01-02T19:00:00",
+    "end": "2027-01-02T22:00:00",
+    "location": "广州 番禺区 广州亚运城综合体育馆 石楼镇兴亚大道33号,地铁4号线海傍站",
+    "price": "380.0元起"
   },
   {
     "id": "4011fecc522d54e10f29",
@@ -195,19 +210,19 @@
     "price": "5.0元起"
   },
   {
-    "id": "54562b4b6598b711d5f9",
+    "id": "1ae6324c8fb9d3e39256",
     "city": "guangzhou",
-    "title": "岭海弦歌·吉羊迎春——2027新年音乐会",
-    "category": "演出",
-    "url": "https://www.douban.com/event/38232514/",
+    "title": "【羽毛球联谊运动趴】“羽”你相约，和志趣相投的朋友度过有趣的周末",
+    "category": "运动",
+    "url": "https://www.douban.com/event/38106413/",
     "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-music",
-    "discoveredAt": "2026-12-29",
-    "lastSeenAt": "2026-12-30",
-    "start": "2027-01-01T19:30:00",
-    "end": "2027-01-01T21:30:00",
-    "location": "广州 天河区 广州大剧院 珠江西路1号（海心沙广场 花城广场 第二少年宫）",
-    "price": "80.0元起"
+    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-party",
+    "discoveredAt": "2026-10-15",
+    "lastSeenAt": "2026-10-27",
+    "start": "2026-10-17T15:00:00",
+    "end": "2027-01-03T18:00:00",
+    "location": "广州 东圃地铁站",
+    "price": "48元(早鸟价)"
   },
   {
     "id": "a189a00cf451479a6586",
@@ -240,6 +255,21 @@
     "price": "29元(灯火)"
   },
   {
+    "id": "54562b4b6598b711d5f9",
+    "city": "guangzhou",
+    "title": "岭海弦歌·吉羊迎春——2027新年音乐会",
+    "category": "演出",
+    "url": "https://www.douban.com/event/38232514/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-music",
+    "discoveredAt": "2026-12-29",
+    "lastSeenAt": "2026-12-30",
+    "start": "2027-01-01T19:30:00",
+    "end": "2027-01-01T21:30:00",
+    "location": "广州 天河区 广州大剧院 珠江西路1号（海心沙广场 花城广场 第二少年宫）",
+    "price": "80.0元起"
+  },
+  {
     "id": "c99ebb82244ff028d6c1",
     "city": "guangzhou",
     "title": "[正佳科学馆]正佳自然科学探索中心",
@@ -253,21 +283,6 @@
     "end": "2026-12-31T23:59:00",
     "location": "广州 天河区 正佳自然科学探索中心(演出售票) 天河南街道天河路228号正佳广场6楼东、北庭",
     "price": "98.0元起"
-  },
-  {
-    "id": "ff214cb4d43c7430751c",
-    "city": "guangzhou",
-    "title": "“冬日可爱 ”爱乐男声合唱团专场合唱新年音乐会",
-    "category": "演出",
-    "url": "https://www.douban.com/event/38042437/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-music",
-    "discoveredAt": "2026-12-29",
-    "lastSeenAt": "2026-12-29",
-    "start": "2027-01-01T20:00:00",
-    "end": "2027-01-02T21:25:00",
-    "location": "广州 越秀区 中山纪念堂·演出厅 东风中路299号",
-    "price": "60.0元起"
   },
   {
     "id": "19e36651d61f915bc35e",
@@ -285,6 +300,21 @@
     "price": "298.0元起"
   },
   {
+    "id": "ff214cb4d43c7430751c",
+    "city": "guangzhou",
+    "title": "“冬日可爱 ”爱乐男声合唱团专场合唱新年音乐会",
+    "category": "演出",
+    "url": "https://www.douban.com/event/38042437/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-music",
+    "discoveredAt": "2026-12-29",
+    "lastSeenAt": "2026-12-29",
+    "start": "2027-01-01T20:00:00",
+    "end": "2027-01-02T21:25:00",
+    "location": "广州 越秀区 中山纪念堂·演出厅 东风中路299号",
+    "price": "60.0元起"
+  },
+  {
     "id": "9617a9a0008eda949495",
     "city": "guangzhou",
     "title": "SPACE VR",
@@ -298,21 +328,6 @@
     "end": "2027-03-31T23:59:00",
     "location": "广州 番禺区 故事之城VR大型空间 钟村街道汉溪大道东路178号广州K11Select项目L1层L129商铺",
     "price": "79.0元起"
-  },
-  {
-    "id": "c8c03c65ee6a8437ede8",
-    "city": "guangzhou",
-    "title": "2027璀璨声辉「我们的爱」华语经典金曲新年夜演唱会",
-    "category": "演出",
-    "url": "https://www.douban.com/event/38193874/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-music",
-    "discoveredAt": "2026-12-29",
-    "lastSeenAt": "2026-12-29",
-    "start": "2027-01-01T19:30:00",
-    "end": "2027-01-01T21:00:00",
-    "location": "广州 越秀区 友谊剧院 人民北路696号",
-    "price": "100.0元起"
   },
   {
     "id": "4f26921b13933329af17",
@@ -330,6 +345,21 @@
     "price": "20元(领队费用)"
   },
   {
+    "id": "c8c03c65ee6a8437ede8",
+    "city": "guangzhou",
+    "title": "2027璀璨声辉「我们的爱」华语经典金曲新年夜演唱会",
+    "category": "演出",
+    "url": "https://www.douban.com/event/38193874/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-music",
+    "discoveredAt": "2026-12-29",
+    "lastSeenAt": "2026-12-29",
+    "start": "2027-01-01T19:30:00",
+    "end": "2027-01-01T21:00:00",
+    "location": "广州 越秀区 友谊剧院 人民北路696号",
+    "price": "100.0元起"
+  },
+  {
     "id": "e258c1595e9f1bd81b6b",
     "city": "guangzhou",
     "title": "VISION WALK幻旅之门（广州凯德云尚店）",
@@ -343,21 +373,6 @@
     "end": "2028-05-31T23:59:59",
     "location": "广州 白云区 幻旅之门 三元里街道云城西路890号凯德广场云尚3楼L3-43/44",
     "price": "168.00元"
-  },
-  {
-    "id": "09c80f6cd0be50c2be3b",
-    "city": "guangzhou",
-    "title": "奇妙嘿夜爱乐之城&汉斯季默双主题钢琴&小提琴&大提琴演奏",
-    "category": "演出",
-    "url": "https://www.douban.com/event/38063523/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-music",
-    "discoveredAt": "2026-12-29",
-    "lastSeenAt": "2026-12-29",
-    "start": "2026-12-31T21:00:00",
-    "end": "2027-01-30T21:30:00",
-    "location": "广州 海珠区 奇妙嘿夜烛光音乐会 赤岗街道广州塔路8号首层168铺奇妙嘿夜烛光音乐厅b1层",
-    "price": "198.0元起"
   },
   {
     "id": "ae456ecd4bc0b459f1d5",
@@ -375,34 +390,34 @@
     "price": "180.0元起"
   },
   {
-    "id": "78d52bcfd14b0640c655",
+    "id": "09c80f6cd0be50c2be3b",
     "city": "guangzhou",
-    "title": "长乐娱池·派对交友市集·桌游·狼人杀(北京路店)",
+    "title": "奇妙嘿夜爱乐之城&汉斯季默双主题钢琴&小提琴&大提琴演奏",
+    "category": "演出",
+    "url": "https://www.douban.com/event/38063523/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-music",
+    "discoveredAt": "2026-12-29",
+    "lastSeenAt": "2026-12-29",
+    "start": "2026-12-31T21:00:00",
+    "end": "2027-01-30T21:30:00",
+    "location": "广州 海珠区 奇妙嘿夜烛光音乐会 赤岗街道广州塔路8号首层168铺奇妙嘿夜烛光音乐厅b1层",
+    "price": "198.0元起"
+  },
+  {
+    "id": "db982996ccdba2c3064c",
+    "city": "guangzhou",
+    "title": "VISION WALK幻旅之门（合生广场店）",
     "category": "展览",
-    "url": "https://www.douban.com/event/37485415/",
+    "url": "https://www.douban.com/event/37953896/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-exhibition",
     "discoveredAt": "2026-12-23",
-    "lastSeenAt": "2026-12-29",
-    "start": "2023-12-25T00:00:00",
-    "end": "2026-12-31T23:59:59",
-    "location": "广州 越秀区 广州长乐娱池·派对交友市集 中山四路395号城壹汇商场2楼208B",
-    "price": "49.90元起"
-  },
-  {
-    "id": "d8fcb100d4945d5dcd90",
-    "city": "guangzhou",
-    "title": "声声不息·港乐经典金曲演唱会",
-    "category": "演出",
-    "url": "https://www.douban.com/event/38069761/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-music",
-    "discoveredAt": "2026-12-28",
-    "lastSeenAt": "2026-12-28",
-    "start": "2027-01-02T19:30:00",
-    "end": "2027-01-02T21:30:00",
-    "location": "广州 越秀区 友谊剧院 人民北路696号",
-    "price": "70.0元起"
+    "lastSeenAt": "2026-12-30",
+    "start": "2026-05-29T00:00:00",
+    "end": "2028-05-31T23:59:59",
+    "location": "广州 海珠区 VISION WALK幻旅之门·沉浸式互动VR 广州大道南249号合生广场L3-34,35,36幻旅之门",
+    "price": "168.00元"
   },
   {
     "id": "cc4c48201c2a64123b81",
@@ -420,34 +435,34 @@
     "price": "29元(早鸟票)"
   },
   {
-    "id": "db982996ccdba2c3064c",
+    "id": "d8fcb100d4945d5dcd90",
     "city": "guangzhou",
-    "title": "VISION WALK幻旅之门（合生广场店）",
-    "category": "展览",
-    "url": "https://www.douban.com/event/37953896/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-exhibition",
-    "discoveredAt": "2026-12-23",
-    "lastSeenAt": "2026-12-23",
-    "start": "2026-05-29T00:00:00",
-    "end": "2028-05-31T23:59:59",
-    "location": "广州 海珠区 VISION WALK幻旅之门·沉浸式互动VR 广州大道南249号合生广场L3-34,35,36幻旅之门",
-    "price": "168.00元"
-  },
-  {
-    "id": "f68be08914c6e3a869a3",
-    "city": "guangzhou",
-    "title": "2027广州新年音乐会 布达佩斯协奏交响乐团音乐会",
+    "title": "声声不息·港乐经典金曲演唱会",
     "category": "演出",
-    "url": "https://www.douban.com/event/38195766/",
+    "url": "https://www.douban.com/event/38069761/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-music",
     "discoveredAt": "2026-12-28",
-    "lastSeenAt": "2026-12-28",
-    "start": "2026-12-31T19:30:00",
+    "lastSeenAt": "2026-12-30",
+    "start": "2027-01-02T19:30:00",
+    "end": "2027-01-02T21:30:00",
+    "location": "广州 越秀区 友谊剧院 人民北路696号",
+    "price": "70.0元起"
+  },
+  {
+    "id": "78d52bcfd14b0640c655",
+    "city": "guangzhou",
+    "title": "长乐娱池·派对交友市集·桌游·狼人杀(北京路店)",
+    "category": "展览",
+    "url": "https://www.douban.com/event/37485415/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-exhibition",
+    "discoveredAt": "2026-12-23",
+    "lastSeenAt": "2026-12-29",
+    "start": "2023-12-25T00:00:00",
     "end": "2026-12-31T23:59:59",
-    "location": "广州 天河区 广州大剧院 珠江西路1号（海心沙广场 花城广场 第二少年宫）",
-    "price": "280.0元起"
+    "location": "广州 越秀区 广州长乐娱池·派对交友市集 中山四路395号城壹汇商场2楼208B",
+    "price": "49.90元起"
   },
   {
     "id": "d93c51a8c8d0b5e413c5",
@@ -465,6 +480,21 @@
     "price": "免费"
   },
   {
+    "id": "f68be08914c6e3a869a3",
+    "city": "guangzhou",
+    "title": "2027广州新年音乐会 布达佩斯协奏交响乐团音乐会",
+    "category": "演出",
+    "url": "https://www.douban.com/event/38195766/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-music",
+    "discoveredAt": "2026-12-28",
+    "lastSeenAt": "2026-12-28",
+    "start": "2026-12-31T19:30:00",
+    "end": "2026-12-31T23:59:59",
+    "location": "广州 天河区 广州大剧院 珠江西路1号（海心沙广场 花城广场 第二少年宫）",
+    "price": "280.0元起"
+  },
+  {
     "id": "b448a7838caace101ad5",
     "city": "guangzhou",
     "title": "【灰色博物馆】广州店",
@@ -478,21 +508,6 @@
     "end": "2027-06-17T23:59:59",
     "location": "广州 越秀区 灰色博物馆 北京路天河城B区3层F302灰色博物馆",
     "price": "58.00元起"
-  },
-  {
-    "id": "0fe5381adcb293a8ab09",
-    "city": "guangzhou",
-    "title": "坂本龙一久石让经典影视作品音乐会",
-    "category": "演出",
-    "url": "https://www.douban.com/event/38099147/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-music",
-    "discoveredAt": "2026-12-27",
-    "lastSeenAt": "2026-12-28",
-    "start": "2026-12-31T19:30:00",
-    "end": "2026-12-31T20:45:00",
-    "location": "广州 天河区 广州红线女大剧院小剧场 珠江新城海安路369号",
-    "price": "80.0元起"
   },
   {
     "id": "1accd16045b1ba308bf4",
@@ -510,6 +525,21 @@
     "price": "199.0元起"
   },
   {
+    "id": "0fe5381adcb293a8ab09",
+    "city": "guangzhou",
+    "title": "坂本龙一久石让经典影视作品音乐会",
+    "category": "演出",
+    "url": "https://www.douban.com/event/38099147/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-music",
+    "discoveredAt": "2026-12-27",
+    "lastSeenAt": "2026-12-30",
+    "start": "2026-12-31T19:30:00",
+    "end": "2026-12-31T20:45:00",
+    "location": "广州 天河区 广州红线女大剧院小剧场 珠江新城海安路369号",
+    "price": "80.0元起"
+  },
+  {
     "id": "fce6a6dfdb93af1c0bd9",
     "city": "guangzhou",
     "title": "[观展需预约]“一念敦煌”石窟艺术大展广州站",
@@ -523,21 +553,6 @@
     "end": "2027-02-20T23:59:00",
     "location": "广州 海珠区 广州艺术博物院(展览售票) 赤岗街道艺苑路198号",
     "price": "68.0元"
-  },
-  {
-    "id": "03ae9b59f9ec5a48a912",
-    "city": "guangzhou",
-    "title": "梁祝&卡农—一生必听的世界经典名曲音乐会",
-    "category": "演出",
-    "url": "https://www.douban.com/event/37687917/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-all",
-    "discoveredAt": "2026-12-25",
-    "lastSeenAt": "2026-12-30",
-    "start": "2027-01-01T19:30:00",
-    "end": "2027-01-01T20:30:00",
-    "location": "广州 越秀区 蓓蕾剧院 人民北路875号",
-    "price": "32.00元起"
   },
   {
     "id": "dd9db47bea04851cfd25",
@@ -555,6 +570,21 @@
     "price": "88.0元起"
   },
   {
+    "id": "03ae9b59f9ec5a48a912",
+    "city": "guangzhou",
+    "title": "梁祝&卡农—一生必听的世界经典名曲音乐会",
+    "category": "演出",
+    "url": "https://www.douban.com/event/37687917/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-all",
+    "discoveredAt": "2026-12-25",
+    "lastSeenAt": "2026-12-30",
+    "start": "2027-01-01T19:30:00",
+    "end": "2027-01-01T20:30:00",
+    "location": "广州 越秀区 蓓蕾剧院 人民北路875号",
+    "price": "32.00元起"
+  },
+  {
     "id": "63e39b558acde4c2b3a1",
     "city": "guangzhou",
     "title": "春阳台门票【含新展】",
@@ -568,21 +598,6 @@
     "end": "2027-01-03T23:59:59",
     "location": "广州 花都区 春阳台 塱头村青云路18号",
     "price": "60.00元起"
-  },
-  {
-    "id": "8184e80e2e5036a1ab64",
-    "city": "guangzhou",
-    "title": "《天空之城》《Summer》《千与千寻》《龙猫》经典动漫视听音乐会",
-    "category": "演出",
-    "url": "https://www.douban.com/event/37687920/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-all",
-    "discoveredAt": "2026-12-25",
-    "lastSeenAt": "2026-12-30",
-    "start": "2027-01-01T14:30:00",
-    "end": "2027-01-01T15:30:00",
-    "location": "广州 越秀区 蓓蕾剧院 人民北路875号",
-    "price": "32.00元起"
   },
   {
     "id": "14e17c50063b525abd1b",
@@ -600,6 +615,21 @@
     "price": "39元(早鸟票)"
   },
   {
+    "id": "8184e80e2e5036a1ab64",
+    "city": "guangzhou",
+    "title": "《天空之城》《Summer》《千与千寻》《龙猫》经典动漫视听音乐会",
+    "category": "演出",
+    "url": "https://www.douban.com/event/37687920/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-all",
+    "discoveredAt": "2026-12-25",
+    "lastSeenAt": "2026-12-30",
+    "start": "2027-01-01T14:30:00",
+    "end": "2027-01-01T15:30:00",
+    "location": "广州 越秀区 蓓蕾剧院 人民北路875号",
+    "price": "32.00元起"
+  },
+  {
     "id": "53b3f62a24c3481747c9",
     "city": "guangzhou",
     "title": "雪蕾香氛博物馆",
@@ -613,21 +643,6 @@
     "end": "2027-01-31T23:59:00",
     "location": "广州 白云区 雪蕾香氛博物馆(演出展览售票) 龙归街道科泰二路1号之二",
     "price": "68.0元起"
-  },
-  {
-    "id": "47adb5689fc720c51914",
-    "city": "guangzhou",
-    "title": "【跨年狂欢】青深民谣音乐会｜[广州必打卡] [情侣约会必看] 永庆坊网红热门拍照打卡点｜",
-    "category": "演出",
-    "url": "https://www.douban.com/event/37588338/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-music",
-    "discoveredAt": "2026-12-25",
-    "lastSeenAt": "2026-12-30",
-    "start": "2026-12-31T20:00:00",
-    "end": "2027-01-31T21:00:00",
-    "location": "广州 海珠区 好说喜剧-纯粹俱乐部店 恩宁路永庆坊钟巷8号4层,黄沙地铁站B口步行490米",
-    "price": "69.00元起"
   },
   {
     "id": "62a29b2f5c81b0f7c89f",
@@ -645,6 +660,21 @@
     "price": "210.0元起"
   },
   {
+    "id": "47adb5689fc720c51914",
+    "city": "guangzhou",
+    "title": "【跨年狂欢】青深民谣音乐会｜[广州必打卡] [情侣约会必看] 永庆坊网红热门拍照打卡点｜",
+    "category": "演出",
+    "url": "https://www.douban.com/event/37588338/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-music",
+    "discoveredAt": "2026-12-25",
+    "lastSeenAt": "2026-12-30",
+    "start": "2026-12-31T20:00:00",
+    "end": "2027-01-31T21:00:00",
+    "location": "广州 海珠区 好说喜剧-纯粹俱乐部店 恩宁路永庆坊钟巷8号4层,黄沙地铁站B口步行490米",
+    "price": "69.00元起"
+  },
+  {
     "id": "d02290362f7e1c455fdc",
     "city": "guangzhou",
     "title": "毕加索艺术展：陶器上的立体主义",
@@ -658,21 +688,6 @@
     "end": "2027-01-30T23:59:00",
     "location": "广州 天河区 广州大剧院·毕加索艺术馆 展览厅 猎德街道大剧院.毕加索艺术馆(实验剧场一层水池与草坪之间入口)",
     "price": "30.0元起"
-  },
-  {
-    "id": "ca4b4d015ce17cefd60d",
-    "city": "guangzhou",
-    "title": "（有座位）《2027私奔月球计划》流行摇滚民谣跨年演唱会｜千人倒计时321出发-广州站",
-    "category": "演出",
-    "url": "https://www.douban.com/event/38061283/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-music",
-    "discoveredAt": "2026-12-25",
-    "lastSeenAt": "2026-12-29",
-    "start": "2026-12-31T19:30:00",
-    "end": "2026-12-31T23:59:00",
-    "location": "广州 天河区 中央车站展演中心 黄埔大道中315号羊城创意产业园2-8号",
-    "price": "138.0元起"
   },
   {
     "id": "e050ec38b23a7d7b5369",
@@ -690,6 +705,21 @@
     "price": "180.0元起"
   },
   {
+    "id": "ca4b4d015ce17cefd60d",
+    "city": "guangzhou",
+    "title": "（有座位）《2027私奔月球计划》流行摇滚民谣跨年演唱会｜千人倒计时321出发-广州站",
+    "category": "演出",
+    "url": "https://www.douban.com/event/38061283/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-music",
+    "discoveredAt": "2026-12-25",
+    "lastSeenAt": "2026-12-29",
+    "start": "2026-12-31T19:30:00",
+    "end": "2026-12-31T23:59:00",
+    "location": "广州 天河区 中央车站展演中心 黄埔大道中315号羊城创意产业园2-8号",
+    "price": "138.0元起"
+  },
+  {
     "id": "a5fc9acc2dd52cffe1c8",
     "city": "guangzhou",
     "title": "Wave浪潮·1914广州当代公共艺术季",
@@ -703,21 +733,6 @@
     "end": "2026-12-31T23:59:00",
     "location": "广州 荔湾区 广船船台1914·演出现场 东沙街道东塱大街45号广州滨江天地船台1914A馆3层",
     "price": "58.0元起"
-  },
-  {
-    "id": "b45d1b2f82b9462644df",
-    "city": "guangzhou",
-    "title": "【二狗旗下】一支麦小剧场｜天河正佳广场每日脱口秀｜爆笑解压精品秀演出｜开心互动&约会推荐｜打卡精选",
-    "category": "演出",
-    "url": "https://www.douban.com/event/37354617/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-all",
-    "discoveredAt": "2026-12-24",
-    "lastSeenAt": "2026-12-30",
-    "start": "2026-12-30T16:30:00",
-    "end": "2027-01-31T21:00:00",
-    "location": "广州 天河区 广州一支麦小剧场-正佳广场店 天河南街道天河路228号正佳广场5层5D088（体育中心地铁站出入口旁）",
-    "price": "120.00元起"
   },
   {
     "id": "17cdeaca8df99bd941ff",
@@ -735,6 +750,21 @@
     "price": "30.00元起"
   },
   {
+    "id": "b45d1b2f82b9462644df",
+    "city": "guangzhou",
+    "title": "【二狗旗下】一支麦小剧场｜天河正佳广场每日脱口秀｜爆笑解压精品秀演出｜开心互动&约会推荐｜打卡精选",
+    "category": "演出",
+    "url": "https://www.douban.com/event/37354617/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-all",
+    "discoveredAt": "2026-12-24",
+    "lastSeenAt": "2026-12-30",
+    "start": "2026-12-30T16:30:00",
+    "end": "2027-01-31T21:00:00",
+    "location": "广州 天河区 广州一支麦小剧场-正佳广场店 天河南街道天河路228号正佳广场5层5D088（体育中心地铁站出入口旁）",
+    "price": "120.00元起"
+  },
+  {
     "id": "06d69a8f714f1a330149",
     "city": "guangzhou",
     "title": "不止于闺阁——宋金时期女性的多面人生",
@@ -748,21 +778,6 @@
     "end": "2027-01-16T17:30:00",
     "location": "广州 越秀区 南越王博物院(王宫展区)",
     "price": "免费"
-  },
-  {
-    "id": "a1086905aefd77850b3b",
-    "city": "guangzhou",
-    "title": "2026-2027湖南卫视芒果TV跨年演唱会",
-    "category": "演出",
-    "url": "https://www.douban.com/event/38238266/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-all",
-    "discoveredAt": "2026-12-24",
-    "lastSeenAt": "2026-12-30",
-    "start": "2026-12-31T19:30:00",
-    "end": "2026-12-31T21:30:00",
-    "location": "广州 南沙区 大湾区文化体育中心-体育场 万顷沙镇文体路1号大湾区文化体育中心",
-    "price": "580.0元起"
   },
   {
     "id": "4a2de3d021cdfd5099b6",
@@ -780,6 +795,21 @@
     "price": "39元(早鸟票)"
   },
   {
+    "id": "a1086905aefd77850b3b",
+    "city": "guangzhou",
+    "title": "2026-2027湖南卫视芒果TV跨年演唱会",
+    "category": "演出",
+    "url": "https://www.douban.com/event/38238266/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-all",
+    "discoveredAt": "2026-12-24",
+    "lastSeenAt": "2026-12-30",
+    "start": "2026-12-31T19:30:00",
+    "end": "2026-12-31T21:30:00",
+    "location": "广州 南沙区 大湾区文化体育中心-体育场 万顷沙镇文体路1号大湾区文化体育中心",
+    "price": "580.0元起"
+  },
+  {
     "id": "979a053f609b291a1a7c",
     "city": "guangzhou",
     "title": "城脉千年——广州建城2240年得名1800年专题展",
@@ -793,21 +823,6 @@
     "end": "2027-01-31T17:30:00",
     "location": "广州 海珠区 广州艺术博物院",
     "price": "免费"
-  },
-  {
-    "id": "bcce1fa6c996b0753f4c",
-    "city": "guangzhou",
-    "title": "维也纳宫廷圆舞曲2027新年音乐会",
-    "category": "演出",
-    "url": "https://www.douban.com/event/37951650/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-all",
-    "discoveredAt": "2026-12-24",
-    "lastSeenAt": "2026-12-30",
-    "start": "2026-12-31T19:30:00",
-    "end": "2026-12-31T23:59:00",
-    "location": "广州 白云区 广州白云国际会议中心世纪大会堂 白云大道南1039-1045号白云国际会议中心",
-    "price": "108.0元起"
   },
   {
     "id": "7b02d2457e6fd6d42cce",
@@ -825,6 +840,21 @@
     "price": "39元(早鸟票)"
   },
   {
+    "id": "bcce1fa6c996b0753f4c",
+    "city": "guangzhou",
+    "title": "维也纳宫廷圆舞曲2027新年音乐会",
+    "category": "演出",
+    "url": "https://www.douban.com/event/37951650/",
+    "source": "豆瓣同城",
+    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-music",
+    "discoveredAt": "2026-12-24",
+    "lastSeenAt": "2026-12-30",
+    "start": "2026-12-31T19:30:00",
+    "end": "2026-12-31T23:59:00",
+    "location": "广州 白云区 广州白云国际会议中心世纪大会堂 白云大道南1039-1045号白云国际会议中心",
+    "price": "108.0元起"
+  },
+  {
     "id": "eefab499a62641c4e213",
     "city": "guangzhou",
     "title": "小王子·星旅奇遇 沉浸式VR大空间体验展",
@@ -838,21 +868,6 @@
     "end": "2027-02-28T23:59:00",
     "location": "广州 天河区 小王子·星旅奇遇沉浸式VR大空间体验展 珠江新城K11购物艺术中心3楼",
     "price": "88.0元起"
-  },
-  {
-    "id": "e5da5fea26789292aa9f",
-    "city": "guangzhou",
-    "title": "游声降噪客厅，跨年元旦特献，小而美音乐会｜市中心老CBD，近淘金地铁站",
-    "category": "演出",
-    "url": "https://www.douban.com/event/37746742/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-music",
-    "discoveredAt": "2026-12-24",
-    "lastSeenAt": "2026-12-30",
-    "start": "2026-12-30T20:00:00",
-    "end": "2027-01-25T23:59:00",
-    "location": "广州 越秀区 游声场FreeField 华乐路32号「华乐外贸服饰汇」商场最里左",
-    "price": "88.00元起"
   },
   {
     "id": "c38328d760c9300777fb",
@@ -870,33 +885,18 @@
     "price": "299.0元起"
   },
   {
-    "id": "a7701164b7353116d04d",
+    "id": "e5da5fea26789292aa9f",
     "city": "guangzhou",
-    "title": "奇妙嘿夜烛光音乐会“爱乐之城”主题世界影视曲目钢琴&小提琴&大提琴演奏",
+    "title": "游声降噪客厅，跨年元旦特献，小而美音乐会｜市中心老CBD，近淘金地铁站",
     "category": "演出",
-    "url": "https://www.douban.com/event/38063511/",
+    "url": "https://www.douban.com/event/37746742/",
     "source": "豆瓣同城",
     "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-music",
     "discoveredAt": "2026-12-24",
     "lastSeenAt": "2026-12-30",
-    "start": "2026-12-31T19:00:00",
-    "end": "2027-01-30T21:30:00",
-    "location": "广州 海珠区 奇妙嘿夜烛光音乐会 赤岗街道广州塔路8号首层168铺奇妙嘿夜烛光音乐厅b1层",
-    "price": "198.0元起"
-  },
-  {
-    "id": "3c159912193edfe4d726",
-    "city": "guangzhou",
-    "title": "在广州邂逅一场「慢放时光」 | 治愈系书友分享会",
-    "category": "其他",
-    "url": "https://www.douban.com/event/37984635/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/guangzhou/events/week-all",
-    "discoveredAt": "2026-10-29",
-    "lastSeenAt": "2026-11-10",
-    "start": "2026-10-31T14:00:00",
-    "end": "2027-01-24T17:00:00",
-    "location": "广州 海珠区 广州海珠区市二宫福兴大厦",
-    "price": "35元(早鸟票)"
+    "start": "2026-12-30T20:00:00",
+    "end": "2027-01-25T23:59:00",
+    "location": "广州 越秀区 游声场FreeField 华乐路32号「华乐外贸服饰汇」商场最里左",
+    "price": "88.00元起"
   }
 ]
