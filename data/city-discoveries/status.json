@@ -1,9 +1,9 @@
 {
   "guangzhou": {
     "status": "ok",
-    "checkedAt": "2026-12-31T21:41:58.399Z",
-    "lastSuccessfulAt": "2026-12-31T21:41:58.399Z",
-    "count": 53,
+    "checkedAt": "2027-01-01T12:08:15.479Z",
+    "lastSuccessfulAt": "2027-01-01T12:08:15.479Z",
+    "count": 55,
     "sources": [
       {
         "url": "https://www.douban.com/location/guangzhou/events/week-all",
@@ -28,7 +28,7 @@
       {
         "url": "https://www.douban.com/location/guangzhou/events/week-sports",
         "status": "ok",
-        "count": 2
+        "count": 1
       },
       {
         "url": "https://www.douban.com/location/guangzhou/events/week-party",
@@ -39,9 +39,9 @@
   },
   "shanghai": {
     "status": "ok",
-    "checkedAt": "2026-12-31T21:41:55.286Z",
-    "lastSuccessfulAt": "2026-12-31T21:41:55.286Z",
-    "count": 44,
+    "checkedAt": "2027-01-01T12:08:10.243Z",
+    "lastSuccessfulAt": "2027-01-01T12:08:10.243Z",
+    "count": 47,
     "sources": [
       {
         "url": "https://www.douban.com/location/shanghai/events/week-all",
@@ -77,9 +77,9 @@
   },
   "hangzhou": {
     "status": "ok",
-    "checkedAt": "2026-12-31T21:42:01.793Z",
-    "lastSuccessfulAt": "2026-12-31T21:42:01.793Z",
-    "count": 39,
+    "checkedAt": "2027-01-01T12:08:19.508Z",
+    "lastSuccessfulAt": "2027-01-01T12:08:19.508Z",
+    "count": 40,
     "sources": [
       {
         "url": "https://www.douban.com/location/hangzhou/events/week-all",
@@ -99,7 +99,7 @@
       {
         "url": "https://www.douban.com/location/hangzhou/events/week-music",
         "status": "ok",
-        "count": 9
+        "count": 10
       },
       {
         "url": "https://www.douban.com/location/hangzhou/events/week-sports",
@@ -115,8 +115,8 @@
   },
   "shenzhen": {
     "status": "ok",
-    "checkedAt": "2026-12-31T21:41:58.804Z",
-    "lastSuccessfulAt": "2026-12-31T21:41:58.804Z",
+    "checkedAt": "2027-01-01T12:08:15.264Z",
+    "lastSuccessfulAt": "2027-01-01T12:08:15.264Z",
     "count": 60,
     "sources": [
       {
@@ -132,7 +132,7 @@
       {
         "url": "https://www.douban.com/location/shenzhen/events/week-film",
         "status": "ok",
-        "count": 2
+        "count": 1
       },
       {
         "url": "https://www.douban.com/location/shenzhen/events/week-music",
@@ -153,9 +153,9 @@
   },
   "beijing": {
     "status": "ok",
-    "checkedAt": "2026-12-31T21:41:55.235Z",
-    "lastSuccessfulAt": "2026-12-31T21:41:55.235Z",
-    "count": 59,
+    "checkedAt": "2027-01-01T12:08:10.539Z",
+    "lastSuccessfulAt": "2027-01-01T12:08:10.539Z",
+    "count": 60,
     "sources": [
       {
         "url": "https://www.douban.com/location/beijing/events/week-all",
