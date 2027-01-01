@@ -583,20 +583,5 @@
     "end": "2027-01-31T21:00:00",
     "location": "杭州 上城区 一支麦小剧场脱口秀｜6楼西湖工联CC 延安路292号工联CC6层614号",
     "price": "39.00元起"
-  },
-  {
-    "id": "48c8711f712d148d7a1c",
-    "city": "hangzhou",
-    "title": "[杭州]【元旦特辑】《天空之城》久石让宫崎骏经典动漫作品名曲音乐会",
-    "category": "演出",
-    "url": "https://www.douban.com/event/38134140/",
-    "source": "豆瓣同城",
-    "sourceUrl": "https://www.douban.com/location/hangzhou/events/week-all",
-    "discoveredAt": "2026-12-25",
-    "lastSeenAt": "2027-01-01",
-    "start": "2027-01-01T19:30:00",
-    "end": "2027-01-01T20:30:00",
-    "location": "杭州 拱墅区 浙江省文化馆小剧场 武林路77号",
-    "price": "100.0元起"
   }
 ]
